@@ -1,0 +1,17 @@
+[project]
+name = "clipstral-fixtures"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.8",
+    "torchvision",
+    "transformers>=5.8",
+    "opencv-python-headless>=4.10",
+    "numpy",
+    "pillow",
+    "safetensors",
+    "huggingface_hub",
+]
+
+[tool.uv]
+package = false

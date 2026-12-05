@@ -1,0 +1,9 @@
+.build/
+.xcdd*/
+.swiftpm/
+Tests/Fixtures/
+Tools/.venv/
+*.xcuserstate
+xcuserdata/
+*.profraw
+/docs/
