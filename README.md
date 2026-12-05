@@ -1,6 +1,6 @@
 # mlx-swift-clipstral
 
-📖 [API documentation](https://mnmly.github.io/mlx-swift-clipstral/) (after `make docs-publish`)
+📖 [API documentation](https://mnmly.github.io/mlx-swift-clipstral/)
 
 [Mistral Multimodal Embed](https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B) ("Clipstral") on
 Apple Silicon with [mlx-swift](https://github.com/ml-explore/mlx-swift): one 1024-d embedding space for
