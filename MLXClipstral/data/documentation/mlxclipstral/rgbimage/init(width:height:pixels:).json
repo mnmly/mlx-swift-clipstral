@@ -1,0 +1,391 @@
+{
+  "abstract" : [
+    {
+      "text" : "Wraps raw RGB bytes (e.g. decoded elsewhere, for bit-level agreement with another pipeline).",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/RGBImage"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/RGBImage\/init(width:height:pixels:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:12MLXClipstral8RGBImageV5width6height6pixelsACSi_SiSays5UInt8VGtcfc",
+    "fragments" : [
+      {
+        "kind" : "identifier",
+        "text" : "init"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "width"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Si",
+        "text" : "Int"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "height"
+      },
+      {
+        "kind" : "text",
+        "text" : ": "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:Si",
+        "text" : "Int"
+      },
+      {
+        "kind" : "text",
+        "text" : ", "
+      },
+      {
+        "kind" : "externalParam",
+        "text" : "pixels"
+      },
+      {
+        "kind" : "text",
+        "text" : ": ["
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:s5UInt8V",
+        "text" : "UInt8"
+      },
+      {
+        "kind" : "text",
+        "text" : "])"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MLXClipstral"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "ImageProcessor.swift",
+      "url" : "https:\/\/github.com\/mnmly\/mlx-swift-clipstral\/blob\/main\/Sources\/MLXClipstral\/Processing\/ImageProcessor.swift#L27"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Initializer",
+    "symbolKind" : "init",
+    "title" : "init(width:height:pixels:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "init"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "width"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Si",
+              "text" : "Int"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "height"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:Si",
+              "text" : "Int"
+            },
+            {
+              "kind" : "text",
+              "text" : ", "
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "pixels"
+            },
+            {
+              "kind" : "text",
+              "text" : ": ["
+            },
+            {
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:s5UInt8V",
+              "text" : "UInt8"
+            },
+            {
+              "kind" : "text",
+              "text" : "])"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    },
+    {
+      "kind" : "parameters",
+      "parameters" : [
+        {
+          "content" : [
+            {
+              "inlineContent" : [
+                {
+                  "text" : "Width in pixels.",
+                  "type" : "text"
+                }
+              ],
+              "type" : "paragraph"
+            }
+          ],
+          "name" : "width"
+        },
+        {
+          "content" : [
+            {
+              "inlineContent" : [
+                {
+                  "text" : "Height in pixels.",
+                  "type" : "text"
+                }
+              ],
+              "type" : "paragraph"
+            }
+          ],
+          "name" : "height"
+        },
+        {
+          "content" : [
+            {
+              "inlineContent" : [
+                {
+                  "text" : "",
+                  "type" : "text"
+                },
+                {
+                  "code" : "width · height · 3",
+                  "type" : "codeVoice"
+                },
+                {
+                  "text" : " bytes, row-major RGB.",
+                  "type" : "text"
+                }
+              ],
+              "type" : "paragraph"
+            }
+          ],
+          "name" : "pixels"
+        }
+      ]
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/mlxclipstral\/rgbimage\/init(width:height:pixels:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral": {
+  "abstract" : [
+    {
+      "text" : "Text, image and video embeddings with Mistral Multimodal Embed (“Clipstral”) on Apple silicon, in",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "one 1024-dimensional space.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MLXClipstral",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/RGBImage": {
+  "abstract" : [
+    {
+      "text" : "An 8-bit RGB raster in row-major ",
+      "type" : "text"
+    },
+    {
+      "code" : "[height, width, 3]",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " order.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "RGBImage"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/RGBImage",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "RGBImage"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "RGBImage",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/rgbimage"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/RGBImage/init(width:height:pixels:)": {
+  "abstract" : [
+    {
+      "text" : "Wraps raw RGB bytes (e.g. decoded elsewhere, for bit-level agreement with another pipeline).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "width"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "height"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "pixels"
+    },
+    {
+      "kind" : "text",
+      "text" : ": ["
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:s5UInt8V",
+      "text" : "UInt8"
+    },
+    {
+      "kind" : "text",
+      "text" : "])"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/RGBImage\/init(width:height:pixels:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(width:height:pixels:)",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/rgbimage\/init(width:height:pixels:)"
+}
+}
+}

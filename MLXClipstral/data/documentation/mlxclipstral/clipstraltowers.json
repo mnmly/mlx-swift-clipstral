@@ -1,0 +1,703 @@
+{
+  "abstract" : [
+    {
+      "text" : "Which towers to build and load. Dropped towers’ weights are never materialized.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:12MLXClipstral15ClipstralTowersV",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "struct"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "ClipstralTowers"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MLXClipstral"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "ClipstralTowers"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "ClipstralModel.swift",
+      "url" : "https:\/\/github.com\/mnmly\/mlx-swift-clipstral\/blob\/main\/Sources\/MLXClipstral\/ClipstralModel.swift#L11"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Structure",
+    "symbolKind" : "struct",
+    "title" : "ClipstralTowers"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "struct"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "ClipstralTowers"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/SQ",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/s25ExpressibleByArrayLiteralP",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/s9OptionSetP",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/SY",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/s8SendableP",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/s16SendableMetatypeP",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/s10SetAlgebraP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Model",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralModel",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/resolveModelDirectory(repo:)"
+      ],
+      "title" : "Model"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/init(rawValue:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/rawValue"
+      ],
+      "title" : "Instance Properties"
+    },
+    {
+      "anchor" : "Type-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/all",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/text",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/vision"
+      ],
+      "title" : "Type Properties"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/Equatable-Implementations",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/OptionSet-Implementations",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/RawRepresentable-Implementations",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/SetAlgebra-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/mlxclipstral\/clipstraltowers"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://mlx-swift-clipstral.mlxclipstral/SQ": {
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/SY": {
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/SY",
+  "title" : "Swift.RawRepresentable",
+  "type" : "unresolvable"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral": {
+  "abstract" : [
+    {
+      "text" : "Text, image and video embeddings with Mistral Multimodal Embed (“Clipstral”) on Apple silicon, in",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "one 1024-dimensional space.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MLXClipstral",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ClipstralConfiguration": {
+  "abstract" : [
+    {
+      "text" : "Hyperparameters of the Clipstral dual encoder, decoded from the checkpoint’s ",
+      "type" : "text"
+    },
+    {
+      "code" : "config.json",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ClipstralConfiguration"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ClipstralConfiguration"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ClipstralConfiguration",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/clipstralconfiguration"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ClipstralModel": {
+  "abstract" : [
+    {
+      "text" : "The Clipstral dual encoder (Mistral Multimodal Embed).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ClipstralModel"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralModel",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ClipstralModel"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ClipstralModel",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/clipstralmodel"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ClipstralTowers": {
+  "abstract" : [
+    {
+      "text" : "Which towers to build and load. Dropped towers’ weights are never materialized.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ClipstralTowers"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ClipstralTowers"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ClipstralTowers",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/clipstraltowers"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ClipstralTowers/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/clipstraltowers\/equatable-implementations"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ClipstralTowers/OptionSet-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/OptionSet-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "OptionSet Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/clipstraltowers\/optionset-implementations"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ClipstralTowers/RawRepresentable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/RawRepresentable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "RawRepresentable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/clipstraltowers\/rawrepresentable-implementations"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ClipstralTowers/SetAlgebra-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/SetAlgebra-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "SetAlgebra Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/clipstraltowers\/setalgebra-implementations"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ClipstralTowers/all": {
+  "abstract" : [
+    {
+      "text" : "Both towers.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "all"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:12MLXClipstral15ClipstralTowersV",
+      "text" : "ClipstralTowers"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/all",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "all",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/clipstraltowers\/all"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ClipstralTowers/init(rawValue:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/init(rawValue:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(rawValue:)",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/clipstraltowers\/init(rawvalue:)"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ClipstralTowers/rawValue": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Si",
+      "text" : "Int"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/rawValue",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "rawValue",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/clipstraltowers\/rawvalue"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ClipstralTowers/text": {
+  "abstract" : [
+    {
+      "text" : "The text tower (783M parameters).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "text"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:12MLXClipstral15ClipstralTowersV",
+      "text" : "ClipstralTowers"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/text",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "text",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/clipstraltowers\/text"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ClipstralTowers/vision": {
+  "abstract" : [
+    {
+      "text" : "The ViT plus the temporal encoder (459M parameters), for images and video.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "static"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "let"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "vision"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:12MLXClipstral15ClipstralTowersV",
+      "text" : "ClipstralTowers"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/vision",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "vision",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/clipstraltowers\/vision"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/resolveModelDirectory(repo:)": {
+  "abstract" : [
+    {
+      "text" : "Newest complete snapshot of ",
+      "type" : "text"
+    },
+    {
+      "code" : "repo",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " in the Hugging Face hub cache",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "(",
+      "type" : "text"
+    },
+    {
+      "code" : "$HF_HUB_CACHE",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", ",
+      "type" : "text"
+    },
+    {
+      "code" : "$HF_HOME\/hub",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " or ",
+      "type" : "text"
+    },
+    {
+      "code" : "~\/.cache\/huggingface\/hub",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : "), downloading it there if missing.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "resolveModelDirectory"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "repo"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "async"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:10Foundation3URLV",
+      "text" : "URL"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/resolveModelDirectory(repo:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "resolveModelDirectory(repo:)",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/resolvemodeldirectory(repo:)"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/s10SetAlgebraP": {
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/s10SetAlgebraP",
+  "title" : "Swift.SetAlgebra",
+  "type" : "unresolvable"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/s25ExpressibleByArrayLiteralP": {
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/s25ExpressibleByArrayLiteralP",
+  "title" : "Swift.ExpressibleByArrayLiteral",
+  "type" : "unresolvable"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/s8SendableP": {
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/s9OptionSetP": {
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/s9OptionSetP",
+  "title" : "Swift.OptionSet",
+  "type" : "unresolvable"
+}
+}
+}

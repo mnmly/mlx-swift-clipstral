@@ -1,0 +1,351 @@
+{
+  "abstract" : [
+    {
+      "text" : "Tokenizes or preprocesses one input (pure CPU; safe to call concurrently).",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/prepare(_:)"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:12MLXClipstral16ClipstralSessionC7prepareyAC13PreparedInputOAA0bF0OKF",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "func"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "prepare"
+      },
+      {
+        "kind" : "text",
+        "text" : "("
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:12MLXClipstral14ClipstralInputO",
+        "text" : "ClipstralInput"
+      },
+      {
+        "kind" : "text",
+        "text" : ") "
+      },
+      {
+        "kind" : "keyword",
+        "text" : "throws"
+      },
+      {
+        "kind" : "text",
+        "text" : " -> "
+      },
+      {
+        "kind" : "typeIdentifier",
+        "preciseIdentifier" : "s:12MLXClipstral16ClipstralSessionC13PreparedInputO",
+        "text" : "PreparedInput"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MLXClipstral"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "ClipstralSession.swift",
+      "url" : "https:\/\/github.com\/mnmly\/mlx-swift-clipstral\/blob\/main\/Sources\/MLXClipstral\/ClipstralSession.swift#L122"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Instance Method",
+    "symbolKind" : "method",
+    "title" : "prepare(_:)"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "func"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "prepare"
+            },
+            {
+              "kind" : "text",
+              "text" : "("
+            },
+            {
+              "kind" : "externalParam",
+              "text" : "_"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "internalParam",
+              "text" : "input"
+            },
+            {
+              "kind" : "text",
+              "text" : ": "
+            },
+            {
+              "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralInput",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:12MLXClipstral14ClipstralInputO",
+              "text" : "ClipstralInput"
+            },
+            {
+              "kind" : "text",
+              "text" : ") "
+            },
+            {
+              "kind" : "keyword",
+              "text" : "throws"
+            },
+            {
+              "kind" : "text",
+              "text" : " -> "
+            },
+            {
+              "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/PreparedInput",
+              "kind" : "typeIdentifier",
+              "preciseIdentifier" : "s:12MLXClipstral16ClipstralSessionC13PreparedInputO",
+              "text" : "PreparedInput"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/mlxclipstral\/clipstralsession\/prepare(_:)"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral": {
+  "abstract" : [
+    {
+      "text" : "Text, image and video embeddings with Mistral Multimodal Embed (“Clipstral”) on Apple silicon, in",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "one 1024-dimensional space.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MLXClipstral",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ClipstralInput": {
+  "abstract" : [
+    {
+      "text" : "One item to embed. Each input is embedded on its own (no joint text+image encoding).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ClipstralInput"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralInput",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ClipstralInput"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ClipstralInput",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/clipstralinput"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ClipstralSession": {
+  "abstract" : [
+    {
+      "text" : "Loads Clipstral once and embeds text, images and videos into one 1024-d space.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "class"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ClipstralSession"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ClipstralSession"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ClipstralSession",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/clipstralsession"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ClipstralSession/PreparedInput": {
+  "abstract" : [
+    {
+      "text" : "An input after tokenization \/ preprocessing, ready to batch.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PreparedInput"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/PreparedInput",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PreparedInput"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ClipstralSession.PreparedInput",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/clipstralsession\/preparedinput"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ClipstralSession/prepare(_:)": {
+  "abstract" : [
+    {
+      "text" : "Tokenizes or preprocesses one input (pure CPU; safe to call concurrently).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "prepare"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:12MLXClipstral14ClipstralInputO",
+      "text" : "ClipstralInput"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:12MLXClipstral16ClipstralSessionC13PreparedInputO",
+      "text" : "PreparedInput"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/prepare(_:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "prepare(_:)",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/clipstralsession\/prepare(_:)"
+}
+}
+}

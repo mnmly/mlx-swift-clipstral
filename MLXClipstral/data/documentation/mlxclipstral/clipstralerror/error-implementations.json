@@ -1,0 +1,148 @@
+{
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralError"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralError\/Error-Implementations"
+  },
+  "kind" : "article",
+  "metadata" : {
+    "modules" : [
+      {
+        "name" : "MLXClipstral"
+      }
+    ],
+    "role" : "collectionGroup",
+    "roleHeading" : "API Collection",
+    "title" : "Error Implementations"
+  },
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Instance-Properties",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralError\/localizedDescription"
+      ],
+      "title" : "Instance Properties"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/mlxclipstral\/clipstralerror\/error-implementations"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral": {
+  "abstract" : [
+    {
+      "text" : "Text, image and video embeddings with Mistral Multimodal Embed (“Clipstral”) on Apple silicon, in",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "one 1024-dimensional space.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MLXClipstral",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ClipstralError": {
+  "abstract" : [
+    {
+      "text" : "Errors from the model and session.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ClipstralError"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralError",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ClipstralError"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ClipstralError",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/clipstralerror"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ClipstralError/localizedDescription": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "var"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "localizedDescription"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralError\/localizedDescription",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "localizedDescription",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/clipstralerror\/localizeddescription"
+}
+}
+}

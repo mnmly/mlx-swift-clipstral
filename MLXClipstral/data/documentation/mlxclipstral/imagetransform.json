@@ -1,0 +1,729 @@
+{
+  "abstract" : [
+    {
+      "text" : "How an image is fitted to the model’s input size.",
+      "type" : "text"
+    }
+  ],
+  "hierarchy" : {
+    "paths" : [
+      [
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral"
+      ]
+    ]
+  },
+  "identifier" : {
+    "interfaceLanguage" : "swift",
+    "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform"
+  },
+  "kind" : "symbol",
+  "metadata" : {
+    "externalID" : "s:12MLXClipstral14ImageTransformO",
+    "fragments" : [
+      {
+        "kind" : "keyword",
+        "text" : "enum"
+      },
+      {
+        "kind" : "text",
+        "text" : " "
+      },
+      {
+        "kind" : "identifier",
+        "text" : "ImageTransform"
+      }
+    ],
+    "modules" : [
+      {
+        "name" : "MLXClipstral"
+      }
+    ],
+    "navigatorTitle" : [
+      {
+        "kind" : "identifier",
+        "text" : "ImageTransform"
+      }
+    ],
+    "remoteSource" : {
+      "fileName" : "ImageProcessor.swift",
+      "url" : "https:\/\/github.com\/mnmly\/mlx-swift-clipstral\/blob\/main\/Sources\/MLXClipstral\/Processing\/ImageProcessor.swift#L85"
+    },
+    "role" : "symbol",
+    "roleHeading" : "Enumeration",
+    "symbolKind" : "enum",
+    "title" : "ImageTransform"
+  },
+  "primaryContentSections" : [
+    {
+      "declarations" : [
+        {
+          "languages" : [
+            "swift"
+          ],
+          "platforms" : [
+            "macOS"
+          ],
+          "tokens" : [
+            {
+              "kind" : "keyword",
+              "text" : "enum"
+            },
+            {
+              "kind" : "text",
+              "text" : " "
+            },
+            {
+              "kind" : "identifier",
+              "text" : "ImageTransform"
+            }
+          ]
+        }
+      ],
+      "kind" : "declarations"
+    }
+  ],
+  "relationshipsSections" : [
+    {
+      "identifiers" : [
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/s12CaseIterableP",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/SQ",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/SH",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/SY",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/s8SendableP",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/s16SendableMetatypeP"
+      ],
+      "kind" : "relationships",
+      "title" : "Conforms To",
+      "type" : "conformsTo"
+    }
+  ],
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 3,
+    "patch" : 0
+  },
+  "sections" : [
+
+  ],
+  "seeAlsoSections" : [
+    {
+      "anchor" : "Preprocessing",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageProcessor",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/PixelValues",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/TextProcessor",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/TextBatch"
+      ],
+      "title" : "Preprocessing"
+    }
+  ],
+  "topicSections" : [
+    {
+      "anchor" : "Enumeration-Cases",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/centerCrop",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/keepRatio",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/squash"
+      ],
+      "title" : "Enumeration Cases"
+    },
+    {
+      "anchor" : "Initializers",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/init(rawValue:)"
+      ],
+      "title" : "Initializers"
+    },
+    {
+      "anchor" : "Default-Implementations",
+      "generated" : true,
+      "identifiers" : [
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/Equatable-Implementations",
+        "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/RawRepresentable-Implementations"
+      ],
+      "title" : "Default Implementations"
+    }
+  ],
+  "variants" : [
+    {
+      "paths" : [
+        "\/documentation\/mlxclipstral\/imagetransform"
+      ],
+      "traits" : [
+        {
+          "interfaceLanguage" : "swift"
+        }
+      ]
+    }
+  ]
+, 
+"references": {
+"doc://mlx-swift-clipstral.mlxclipstral/SH": {
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/SH",
+  "title" : "Swift.Hashable",
+  "type" : "unresolvable"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/SQ": {
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/SQ",
+  "title" : "Swift.Equatable",
+  "type" : "unresolvable"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/SY": {
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/SY",
+  "title" : "Swift.RawRepresentable",
+  "type" : "unresolvable"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral": {
+  "abstract" : [
+    {
+      "text" : "Text, image and video embeddings with Mistral Multimodal Embed (“Clipstral”) on Apple silicon, in",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "one 1024-dimensional space.",
+      "type" : "text"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral",
+  "kind" : "symbol",
+  "role" : "collection",
+  "title" : "MLXClipstral",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ClipstralModel/textEmbeddings(inputIds:attentionMask:normalize:)": {
+  "abstract" : [
+    {
+      "text" : "Text embeddings (",
+      "type" : "text"
+    },
+    {
+      "code" : "get_text_features",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ").",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "func"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "textEmbeddings"
+    },
+    {
+      "kind" : "text",
+      "text" : "("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "inputIds"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:3MLX8MLXArrayC",
+      "text" : "MLXArray"
+    },
+    {
+      "kind" : "text",
+      "text" : ", "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "attentionMask"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:3MLX8MLXArrayC",
+      "text" : "MLXArray"
+    },
+    {
+      "kind" : "text",
+      "text" : "?, "
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "normalize"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:Sb",
+      "text" : "Bool"
+    },
+    {
+      "kind" : "text",
+      "text" : ") "
+    },
+    {
+      "kind" : "keyword",
+      "text" : "throws"
+    },
+    {
+      "kind" : "text",
+      "text" : " -> "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:3MLX8MLXArrayC",
+      "text" : "MLXArray"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralModel\/textEmbeddings(inputIds:attentionMask:normalize:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "textEmbeddings(inputIds:attentionMask:normalize:)",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/clipstralmodel\/textembeddings(inputids:attentionmask:normalize:)"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ImageProcessor": {
+  "abstract" : [
+    {
+      "text" : "Image preprocessing of ",
+      "type" : "text"
+    },
+    {
+      "code" : "MistralContrastiveImageProcessor",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " (OpenCV INTER_AREA resize).",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ImageProcessor"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageProcessor",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ImageProcessor"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ImageProcessor",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/imageprocessor"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ImageTransform": {
+  "abstract" : [
+    {
+      "text" : "How an image is fitted to the model’s input size.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "enum"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "ImageTransform"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "ImageTransform"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "ImageTransform",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/imagetransform"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ImageTransform/Equatable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/Equatable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "Equatable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/imagetransform\/equatable-implementations"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ImageTransform/RawRepresentable-Implementations": {
+  "abstract" : [
+
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/RawRepresentable-Implementations",
+  "kind" : "article",
+  "role" : "collectionGroup",
+  "title" : "RawRepresentable Implementations",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/imagetransform\/rawrepresentable-implementations"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ImageTransform/centerCrop": {
+  "abstract" : [
+    {
+      "text" : "Shortest side to ",
+      "type" : "text"
+    },
+    {
+      "code" : "size",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", then a centered ",
+      "type" : "text"
+    },
+    {
+      "code" : "size × size",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " crop. ",
+      "type" : "text"
+    },
+    {
+      "code" : "size",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " must be a multiple of 28.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "centerCrop"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/centerCrop",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ImageTransform.centerCrop",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/imagetransform\/centercrop"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ImageTransform/init(rawValue:)": {
+  "abstract" : [
+
+  ],
+  "fragments" : [
+    {
+      "kind" : "identifier",
+      "text" : "init"
+    },
+    {
+      "kind" : "text",
+      "text" : "?("
+    },
+    {
+      "kind" : "externalParam",
+      "text" : "rawValue"
+    },
+    {
+      "kind" : "text",
+      "text" : ": "
+    },
+    {
+      "kind" : "typeIdentifier",
+      "preciseIdentifier" : "s:SS",
+      "text" : "String"
+    },
+    {
+      "kind" : "text",
+      "text" : ")"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/init(rawValue:)",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "init(rawValue:)",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/imagetransform\/init(rawvalue:)"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ImageTransform/keepRatio": {
+  "abstract" : [
+    {
+      "text" : "Longest side to ",
+      "type" : "text"
+    },
+    {
+      "code" : "size",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : ", aspect ratio kept, each side rounded ",
+      "type" : "text"
+    },
+    {
+      "inlineContent" : [
+        {
+          "text" : "up",
+          "type" : "text"
+        }
+      ],
+      "type" : "strong"
+    },
+    {
+      "text" : " to a multiple of 28.",
+      "type" : "text"
+    },
+    {
+      "text" : " ",
+      "type" : "text"
+    },
+    {
+      "text" : "The default; per-image sizes vary.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "keepRatio"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/keepRatio",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ImageTransform.keepRatio",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/imagetransform\/keepratio"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/ImageTransform/squash": {
+  "abstract" : [
+    {
+      "text" : "Both sides to ",
+      "type" : "text"
+    },
+    {
+      "code" : "size",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " (aspect ratio distorted). ",
+      "type" : "text"
+    },
+    {
+      "code" : "size",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " must be a multiple of 28.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "case"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "squash"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/squash",
+  "kind" : "symbol",
+  "role" : "symbol",
+  "title" : "ImageTransform.squash",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/imagetransform\/squash"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/PixelValues": {
+  "abstract" : [
+    {
+      "text" : "Normalized pixels for one image, ",
+      "type" : "text"
+    },
+    {
+      "code" : "[height, width, 3]",
+      "type" : "codeVoice"
+    },
+    {
+      "text" : " float32 row-major.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "PixelValues"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/PixelValues",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "PixelValues"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "PixelValues",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/pixelvalues"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/TextBatch": {
+  "abstract" : [
+    {
+      "text" : "Tokenized, right-padded text batch for ",
+      "type" : "text"
+    },
+    {
+      "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralModel\/textEmbeddings(inputIds:attentionMask:normalize:)",
+      "isActive" : true,
+      "type" : "reference"
+    },
+    {
+      "text" : ".",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextBatch"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/TextBatch",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextBatch"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextBatch",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/textbatch"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/documentation/MLXClipstral/TextProcessor": {
+  "abstract" : [
+    {
+      "text" : "Tokenizer wrapper for Clipstral’s text tower.",
+      "type" : "text"
+    }
+  ],
+  "fragments" : [
+    {
+      "kind" : "keyword",
+      "text" : "struct"
+    },
+    {
+      "kind" : "text",
+      "text" : " "
+    },
+    {
+      "kind" : "identifier",
+      "text" : "TextProcessor"
+    }
+  ],
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/TextProcessor",
+  "kind" : "symbol",
+  "navigatorTitle" : [
+    {
+      "kind" : "identifier",
+      "text" : "TextProcessor"
+    }
+  ],
+  "role" : "symbol",
+  "title" : "TextProcessor",
+  "type" : "topic",
+  "url" : "\/documentation\/mlxclipstral\/textprocessor"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/s12CaseIterableP": {
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/s12CaseIterableP",
+  "title" : "Swift.CaseIterable",
+  "type" : "unresolvable"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/s16SendableMetatypeP": {
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/s16SendableMetatypeP",
+  "title" : "Swift.SendableMetatype",
+  "type" : "unresolvable"
+},
+"doc://mlx-swift-clipstral.mlxclipstral/s8SendableP": {
+  "identifier" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/s8SendableP",
+  "title" : "Swift.Sendable",
+  "type" : "unresolvable"
+}
+}
+}

@@ -1,0 +1,1404 @@
+{
+  "includedArchiveIdentifiers" : [
+    "mlx-swift-clipstral.mlxclipstral"
+  ],
+  "interfaceLanguages" : {
+    "swift" : [
+      {
+        "children" : [
+          {
+            "title" : "Embedding and search",
+            "type" : "groupMarker"
+          },
+          {
+            "children" : [
+              {
+                "title" : "Instance Properties",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/configuration",
+                "title" : "let configuration: ClipstralSessionConfiguration",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/dimension",
+                "title" : "var dimension: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/image",
+                "title" : "let image: ImageProcessor",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/model",
+                "title" : "let model: ClipstralModel",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/text",
+                "title" : "let text: TextProcessor",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/video",
+                "title" : "let video: ImageProcessor",
+                "type" : "property"
+              },
+              {
+                "title" : "Instance Methods",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/clearcache()",
+                "title" : "func clearCache()",
+                "type" : "method"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/embed(_:)",
+                "title" : "func embed([ClipstralInput]) async throws -> [[Float]]",
+                "type" : "method"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/embed(count:load:onresult:)",
+                "title" : "func embed(count: Int, load: InputLoader, onResult: (_ index: Int, _ result: Result<[Float], any Error>) -> Void) async throws",
+                "type" : "method"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/embed(images:)",
+                "title" : "func embed(images: [RGBImage]) async throws -> [[Float]]",
+                "type" : "method"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/embed(texts:)",
+                "title" : "func embed(texts: [String]) async throws -> [[Float]]",
+                "type" : "method"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/embed(videos:)",
+                "title" : "func embed(videos: [[RGBImage]]) async throws -> [[Float]]",
+                "type" : "method"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/forward(_:)",
+                "title" : "func forward([PreparedInput]) throws -> MLXArray",
+                "type" : "method"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/prepare(_:)",
+                "title" : "func prepare(ClipstralInput) throws -> PreparedInput",
+                "type" : "method"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/probabilities(query:candidates:)",
+                "title" : "func probabilities(query: [Float], candidates: [[Float]]) -> [Float]",
+                "type" : "method"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/prototype(prompts:)",
+                "title" : "func prototype(prompts: [String]) throws -> [Float]",
+                "type" : "method"
+              },
+              {
+                "title" : "Type Aliases",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/inputloader",
+                "title" : "ClipstralSession.InputLoader",
+                "type" : "typealias"
+              },
+              {
+                "title" : "Type Methods",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/load(_:)",
+                "title" : "static func load(ClipstralSessionConfiguration) async throws -> ClipstralSession",
+                "type" : "method"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/rank(query:candidates:)",
+                "title" : "static func rank(query: [Float], candidates: [[Float]]) -> [(index: Int, score: Float)]",
+                "type" : "method"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/similarity(_:_:)",
+                "title" : "static func similarity([Float], [Float]) -> Float",
+                "type" : "method"
+              },
+              {
+                "title" : "Enumerations",
+                "type" : "groupMarker"
+              },
+              {
+                "children" : [
+                  {
+                    "title" : "Enumeration Cases",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstralsession\/preparedinput\/image(_:)",
+                    "title" : "case image(PixelValues)",
+                    "type" : "case"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstralsession\/preparedinput\/text(_:)",
+                    "title" : "case text([Int])",
+                    "type" : "case"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstralsession\/preparedinput\/video(_:)",
+                    "title" : "case video([PixelValues])",
+                    "type" : "case"
+                  }
+                ],
+                "path" : "\/documentation\/mlxclipstral\/clipstralsession\/preparedinput",
+                "title" : "ClipstralSession.PreparedInput",
+                "type" : "enum"
+              }
+            ],
+            "path" : "\/documentation\/mlxclipstral\/clipstralsession",
+            "title" : "ClipstralSession",
+            "type" : "class"
+          },
+          {
+            "path" : "\/documentation\/mlxclipstral\/clipstralsession\/inputloader",
+            "title" : "ClipstralSession.InputLoader",
+            "type" : "typealias"
+          },
+          {
+            "children" : [
+              {
+                "title" : "Initializers",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsessionconfiguration\/init()",
+                "title" : "init()",
+                "type" : "init"
+              },
+              {
+                "title" : "Instance Properties",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsessionconfiguration\/cachelimit",
+                "title" : "var cacheLimit: Int?",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsessionconfiguration\/directory",
+                "title" : "var directory: URL?",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsessionconfiguration\/dtype",
+                "title" : "var dtype: DType?",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsessionconfiguration\/imagebatchsize",
+                "title" : "var imageBatchSize: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsessionconfiguration\/imagesize",
+                "title" : "var imageSize: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsessionconfiguration\/imagetransform",
+                "title" : "var imageTransform: ImageTransform",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsessionconfiguration\/lookahead",
+                "title" : "var lookahead: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsessionconfiguration\/maxbatchtokens",
+                "title" : "var maxBatchTokens: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsessionconfiguration\/maxtexttokens",
+                "title" : "var maxTextTokens: Int?",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsessionconfiguration\/parallelism",
+                "title" : "var parallelism: Int?",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsessionconfiguration\/repo",
+                "title" : "var repo: String",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsessionconfiguration\/textbatchsize",
+                "title" : "var textBatchSize: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsessionconfiguration\/towers",
+                "title" : "var towers: ClipstralTowers",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralsessionconfiguration\/videosize",
+                "title" : "var videoSize: Int",
+                "type" : "property"
+              }
+            ],
+            "path" : "\/documentation\/mlxclipstral\/clipstralsessionconfiguration",
+            "title" : "ClipstralSessionConfiguration",
+            "type" : "struct"
+          },
+          {
+            "children" : [
+              {
+                "title" : "Enumeration Cases",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralinput\/image(_:)",
+                "title" : "case image(RGBImage)",
+                "type" : "case"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralinput\/text(_:)",
+                "title" : "case text(String)",
+                "type" : "case"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralinput\/video(_:)",
+                "title" : "case video([RGBImage])",
+                "type" : "case"
+              }
+            ],
+            "path" : "\/documentation\/mlxclipstral\/clipstralinput",
+            "title" : "ClipstralInput",
+            "type" : "enum"
+          },
+          {
+            "title" : "Decoding media",
+            "type" : "groupMarker"
+          },
+          {
+            "children" : [
+              {
+                "title" : "Type Methods",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/medialoader\/evenlyspacedindices(framecount:count:)",
+                "title" : "static func evenlySpacedIndices(frameCount: Int, count: Int) -> [Int]",
+                "type" : "method"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/medialoader\/image(_:)",
+                "title" : "static func image(URL) throws -> RGBImage",
+                "type" : "method"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/medialoader\/kind(of:)",
+                "title" : "static func kind(of: URL) -> Kind?",
+                "type" : "method"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/medialoader\/video(_:framecount:)",
+                "title" : "static func video(URL, frameCount: Int) async throws -> [RGBImage]",
+                "type" : "method"
+              },
+              {
+                "title" : "Enumerations",
+                "type" : "groupMarker"
+              },
+              {
+                "children" : [
+                  {
+                    "title" : "Enumeration Cases",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/medialoader\/kind\/image",
+                    "title" : "case image",
+                    "type" : "case"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/medialoader\/kind\/video",
+                    "title" : "case video",
+                    "type" : "case"
+                  },
+                  {
+                    "title" : "Default Implementations",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "children" : [
+                      {
+                        "title" : "Operators",
+                        "type" : "groupMarker"
+                      },
+                      {
+                        "path" : "\/documentation\/mlxclipstral\/medialoader\/kind\/!=(_:_:)",
+                        "title" : "static func != (borrowing Self, borrowing Self) -> Bool",
+                        "type" : "op"
+                      }
+                    ],
+                    "path" : "\/documentation\/mlxclipstral\/medialoader\/kind\/equatable-implementations",
+                    "title" : "Equatable Implementations",
+                    "type" : "collection"
+                  }
+                ],
+                "path" : "\/documentation\/mlxclipstral\/medialoader\/kind",
+                "title" : "MediaLoader.Kind",
+                "type" : "enum"
+              },
+              {
+                "children" : [
+                  {
+                    "title" : "Enumeration Cases",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/medialoader\/loaderror\/noframes(_:)",
+                    "title" : "case noFrames(URL)",
+                    "type" : "case"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/medialoader\/loaderror\/novideotrack(_:)",
+                    "title" : "case noVideoTrack(URL)",
+                    "type" : "case"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/medialoader\/loaderror\/unreadable(_:)",
+                    "title" : "case unreadable(URL)",
+                    "type" : "case"
+                  },
+                  {
+                    "title" : "Instance Properties",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/medialoader\/loaderror\/errordescription",
+                    "title" : "var errorDescription: String?",
+                    "type" : "property"
+                  },
+                  {
+                    "title" : "Default Implementations",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "children" : [
+                      {
+                        "title" : "Instance Properties",
+                        "type" : "groupMarker"
+                      },
+                      {
+                        "path" : "\/documentation\/mlxclipstral\/medialoader\/loaderror\/localizeddescription",
+                        "title" : "var localizedDescription: String",
+                        "type" : "property"
+                      }
+                    ],
+                    "path" : "\/documentation\/mlxclipstral\/medialoader\/loaderror\/error-implementations",
+                    "title" : "Error Implementations",
+                    "type" : "collection"
+                  },
+                  {
+                    "children" : [
+                      {
+                        "title" : "Instance Properties",
+                        "type" : "groupMarker"
+                      },
+                      {
+                        "path" : "\/documentation\/mlxclipstral\/medialoader\/loaderror\/failurereason",
+                        "title" : "var failureReason: String?",
+                        "type" : "property"
+                      },
+                      {
+                        "path" : "\/documentation\/mlxclipstral\/medialoader\/loaderror\/helpanchor",
+                        "title" : "var helpAnchor: String?",
+                        "type" : "property"
+                      },
+                      {
+                        "path" : "\/documentation\/mlxclipstral\/medialoader\/loaderror\/recoverysuggestion",
+                        "title" : "var recoverySuggestion: String?",
+                        "type" : "property"
+                      }
+                    ],
+                    "path" : "\/documentation\/mlxclipstral\/medialoader\/loaderror\/localizederror-implementations",
+                    "title" : "LocalizedError Implementations",
+                    "type" : "collection"
+                  }
+                ],
+                "path" : "\/documentation\/mlxclipstral\/medialoader\/loaderror",
+                "title" : "MediaLoader.LoadError",
+                "type" : "enum"
+              }
+            ],
+            "path" : "\/documentation\/mlxclipstral\/medialoader",
+            "title" : "MediaLoader",
+            "type" : "enum"
+          },
+          {
+            "children" : [
+              {
+                "title" : "Initializers",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/rgbimage\/init(_:)",
+                "title" : "init(CGImage)",
+                "type" : "init"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/rgbimage\/init(width:height:pixels:)",
+                "title" : "init(width: Int, height: Int, pixels: [UInt8])",
+                "type" : "init"
+              },
+              {
+                "title" : "Instance Properties",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/rgbimage\/height",
+                "title" : "let height: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/rgbimage\/pixels",
+                "title" : "var pixels: [UInt8]",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/rgbimage\/width",
+                "title" : "let width: Int",
+                "type" : "property"
+              }
+            ],
+            "path" : "\/documentation\/mlxclipstral\/rgbimage",
+            "title" : "RGBImage",
+            "type" : "struct"
+          },
+          {
+            "title" : "Preprocessing",
+            "type" : "groupMarker"
+          },
+          {
+            "children" : [
+              {
+                "title" : "Initializers",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/imageprocessor\/init(transform:size:)",
+                "title" : "init(transform: ImageTransform, size: Int)",
+                "type" : "init"
+              },
+              {
+                "title" : "Instance Properties",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/imageprocessor\/size",
+                "title" : "var size: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/imageprocessor\/transform",
+                "title" : "var transform: ImageTransform",
+                "type" : "property"
+              },
+              {
+                "title" : "Instance Methods",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/imageprocessor\/callasfunction(_:)",
+                "title" : "func callAsFunction(RGBImage) -> PixelValues",
+                "type" : "method"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/imageprocessor\/validate()",
+                "title" : "func validate() throws",
+                "type" : "method"
+              },
+              {
+                "title" : "Type Properties",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/imageprocessor\/gridunit",
+                "title" : "static let gridUnit: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/imageprocessor\/mean",
+                "title" : "static let mean: [Float]",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/imageprocessor\/std",
+                "title" : "static let std: [Float]",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/imageprocessor\/video",
+                "title" : "static let video: ImageProcessor",
+                "type" : "property"
+              }
+            ],
+            "path" : "\/documentation\/mlxclipstral\/imageprocessor",
+            "title" : "ImageProcessor",
+            "type" : "struct"
+          },
+          {
+            "children" : [
+              {
+                "title" : "Enumeration Cases",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/imagetransform\/centercrop",
+                "title" : "case centerCrop",
+                "type" : "case"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/imagetransform\/keepratio",
+                "title" : "case keepRatio",
+                "type" : "case"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/imagetransform\/squash",
+                "title" : "case squash",
+                "type" : "case"
+              },
+              {
+                "title" : "Initializers",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/imagetransform\/init(rawvalue:)",
+                "title" : "init?(rawValue: String)",
+                "type" : "init"
+              },
+              {
+                "title" : "Default Implementations",
+                "type" : "groupMarker"
+              },
+              {
+                "children" : [
+                  {
+                    "title" : "Operators",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/imagetransform\/!=(_:_:)",
+                    "title" : "static func != (borrowing Self, borrowing Self) -> Bool",
+                    "type" : "op"
+                  }
+                ],
+                "path" : "\/documentation\/mlxclipstral\/imagetransform\/equatable-implementations",
+                "title" : "Equatable Implementations",
+                "type" : "collection"
+              },
+              {
+                "children" : [
+                  {
+                    "title" : "Instance Properties",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/imagetransform\/hashvalue",
+                    "title" : "var hashValue: Int",
+                    "type" : "property"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/imagetransform\/rawattachmentvaluerepresentation",
+                    "title" : "var rawAttachmentValueRepresentation: CVAttachmentRawValue",
+                    "type" : "property"
+                  },
+                  {
+                    "title" : "Instance Methods",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/imagetransform\/hash(into:)",
+                    "title" : "func hash(into: inout Hasher)",
+                    "type" : "method"
+                  },
+                  {
+                    "title" : "Type Methods",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/imagetransform\/makefromrawattachmentvalue(_:)",
+                    "title" : "static func makeFromRawAttachmentValue(CVAttachmentRawValue) -> Self?",
+                    "type" : "method"
+                  }
+                ],
+                "path" : "\/documentation\/mlxclipstral\/imagetransform\/rawrepresentable-implementations",
+                "title" : "RawRepresentable Implementations",
+                "type" : "collection"
+              }
+            ],
+            "path" : "\/documentation\/mlxclipstral\/imagetransform",
+            "title" : "ImageTransform",
+            "type" : "enum"
+          },
+          {
+            "children" : [
+              {
+                "title" : "Instance Properties",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/pixelvalues\/array",
+                "title" : "var array: MLXArray",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/pixelvalues\/height",
+                "title" : "let height: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/pixelvalues\/values",
+                "title" : "var values: [Float]",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/pixelvalues\/width",
+                "title" : "let width: Int",
+                "type" : "property"
+              }
+            ],
+            "path" : "\/documentation\/mlxclipstral\/pixelvalues",
+            "title" : "PixelValues",
+            "type" : "struct"
+          },
+          {
+            "children" : [
+              {
+                "title" : "Initializers",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/textprocessor\/init(tokenizer:eostokenid:)",
+                "title" : "init(tokenizer: any Tokenizer, eosTokenId: Int)",
+                "type" : "init"
+              },
+              {
+                "title" : "Instance Properties",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/textprocessor\/eostokenid",
+                "title" : "let eosTokenId: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/textprocessor\/padtokenid",
+                "title" : "let padTokenId: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/textprocessor\/tokenizer",
+                "title" : "let tokenizer: any Tokenizer",
+                "type" : "property"
+              },
+              {
+                "title" : "Instance Methods",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/textprocessor\/batch(_:)",
+                "title" : "func batch([[Int]]) -> TextBatch",
+                "type" : "method"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/textprocessor\/encode(_:maxtokens:)",
+                "title" : "func encode(String, maxTokens: Int?) -> [Int]",
+                "type" : "method"
+              },
+              {
+                "title" : "Type Methods",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/textprocessor\/load(directory:eostokenid:)",
+                "title" : "static func load(directory: URL, eosTokenId: Int) async throws -> TextProcessor",
+                "type" : "method"
+              }
+            ],
+            "path" : "\/documentation\/mlxclipstral\/textprocessor",
+            "title" : "TextProcessor",
+            "type" : "struct"
+          },
+          {
+            "children" : [
+              {
+                "title" : "Instance Properties",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/textbatch\/attentionmask",
+                "title" : "var attentionMask: [Int32]",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/textbatch\/attentionmaskarray",
+                "title" : "var attentionMaskArray: MLXArray",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/textbatch\/count",
+                "title" : "var count: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/textbatch\/inputids",
+                "title" : "var inputIds: [Int32]",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/textbatch\/inputidsarray",
+                "title" : "var inputIdsArray: MLXArray",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/textbatch\/length",
+                "title" : "var length: Int",
+                "type" : "property"
+              }
+            ],
+            "path" : "\/documentation\/mlxclipstral\/textbatch",
+            "title" : "TextBatch",
+            "type" : "struct"
+          },
+          {
+            "title" : "Model",
+            "type" : "groupMarker"
+          },
+          {
+            "children" : [
+              {
+                "title" : "Initializers",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralmodel\/init(_:towers:)",
+                "title" : "init(ClipstralConfiguration, towers: ClipstralTowers)",
+                "type" : "init"
+              },
+              {
+                "title" : "Instance Properties",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralmodel\/configuration",
+                "title" : "let configuration: ClipstralConfiguration",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralmodel\/supportsvideo",
+                "title" : "var supportsVideo: Bool",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralmodel\/temperature",
+                "title" : "var temperature: Float",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralmodel\/towers",
+                "title" : "let towers: ClipstralTowers",
+                "type" : "property"
+              },
+              {
+                "title" : "Instance Methods",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralmodel\/imageembeddings(_:)-32xdr",
+                "title" : "func imageEmbeddings([MLXArray]) throws -> MLXArray",
+                "type" : "method"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralmodel\/imageembeddings(_:)-gtg5",
+                "title" : "func imageEmbeddings(MLXArray) throws -> MLXArray",
+                "type" : "method"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralmodel\/textembeddings(inputids:attentionmask:normalize:)",
+                "title" : "func textEmbeddings(inputIds: MLXArray, attentionMask: MLXArray?, normalize: Bool) throws -> MLXArray",
+                "type" : "method"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralmodel\/videoembeddings(_:)",
+                "title" : "func videoEmbeddings([MLXArray]) throws -> MLXArray",
+                "type" : "method"
+              },
+              {
+                "title" : "Type Properties",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralmodel\/defaultrepo",
+                "title" : "static let defaultRepo: String",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralmodel\/verifiedrevision",
+                "title" : "static let verifiedRevision: String",
+                "type" : "property"
+              },
+              {
+                "title" : "Type Methods",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralmodel\/load(directory:towers:dtype:)",
+                "title" : "static func load(directory: URL, towers: ClipstralTowers, dtype: DType?) throws -> ClipstralModel",
+                "type" : "method"
+              }
+            ],
+            "path" : "\/documentation\/mlxclipstral\/clipstralmodel",
+            "title" : "ClipstralModel",
+            "type" : "class"
+          },
+          {
+            "children" : [
+              {
+                "title" : "Initializers",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/init(rawvalue:)",
+                "title" : "init(rawValue: Int)",
+                "type" : "init"
+              },
+              {
+                "title" : "Instance Properties",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/rawvalue",
+                "title" : "let rawValue: Int",
+                "type" : "property"
+              },
+              {
+                "title" : "Type Properties",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/all",
+                "title" : "static let all: ClipstralTowers",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/text",
+                "title" : "static let text: ClipstralTowers",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/vision",
+                "title" : "static let vision: ClipstralTowers",
+                "type" : "property"
+              },
+              {
+                "title" : "Default Implementations",
+                "type" : "groupMarker"
+              },
+              {
+                "children" : [
+                  {
+                    "title" : "Operators",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/!=(_:_:)",
+                    "title" : "static func != (borrowing Self, borrowing Self) -> Bool",
+                    "type" : "op"
+                  }
+                ],
+                "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/equatable-implementations",
+                "title" : "Equatable Implementations",
+                "type" : "collection"
+              },
+              {
+                "children" : [
+                  {
+                    "title" : "Initializers",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/init()",
+                    "title" : "init()",
+                    "type" : "init"
+                  },
+                  {
+                    "title" : "Instance Methods",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/contains(_:)",
+                    "title" : "func contains(Self) -> Bool",
+                    "type" : "method"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/formintersection(_:)",
+                    "title" : "func formIntersection(Self)",
+                    "type" : "method"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/formsymmetricdifference(_:)",
+                    "title" : "func formSymmetricDifference(Self)",
+                    "type" : "method"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/formunion(_:)",
+                    "title" : "func formUnion(Self)",
+                    "type" : "method"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/insert(_:)-4aw11",
+                    "title" : "func insert(Self.Element) -> (inserted: Bool, memberAfterInsert: Self.Element)",
+                    "type" : "method"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/insert(_:)-64020",
+                    "title" : "func insert(Self.Element) -> (inserted: Bool, memberAfterInsert: Self.Element)",
+                    "type" : "method"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/intersection(_:)",
+                    "title" : "func intersection(Self) -> Self",
+                    "type" : "method"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/remove(_:)",
+                    "title" : "func remove(Self.Element) -> Self.Element?",
+                    "type" : "method"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/symmetricdifference(_:)",
+                    "title" : "func symmetricDifference(Self) -> Self",
+                    "type" : "method"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/union(_:)",
+                    "title" : "func union(Self) -> Self",
+                    "type" : "method"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/update(with:)",
+                    "title" : "func update(with: Self.Element) -> Self.Element?",
+                    "type" : "method"
+                  }
+                ],
+                "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/optionset-implementations",
+                "title" : "OptionSet Implementations",
+                "type" : "collection"
+              },
+              {
+                "children" : [
+                  {
+                    "title" : "Instance Properties",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/rawattachmentvaluerepresentation",
+                    "title" : "var rawAttachmentValueRepresentation: CVAttachmentRawValue",
+                    "type" : "property"
+                  },
+                  {
+                    "title" : "Type Methods",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/makefromrawattachmentvalue(_:)",
+                    "title" : "static func makeFromRawAttachmentValue(CVAttachmentRawValue) -> Self?",
+                    "type" : "method"
+                  }
+                ],
+                "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/rawrepresentable-implementations",
+                "title" : "RawRepresentable Implementations",
+                "type" : "collection"
+              },
+              {
+                "children" : [
+                  {
+                    "title" : "Initializers",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/init(_:)",
+                    "title" : "init<S>(S)",
+                    "type" : "init"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/init(arrayliteral:)",
+                    "title" : "init(arrayLiteral: Self.Element...)",
+                    "type" : "init"
+                  },
+                  {
+                    "title" : "Instance Properties",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/isempty",
+                    "title" : "var isEmpty: Bool",
+                    "type" : "property"
+                  },
+                  {
+                    "title" : "Instance Methods",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/isdisjoint(with:)",
+                    "title" : "func isDisjoint(with: Self) -> Bool",
+                    "type" : "method"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/isstrictsubset(of:)",
+                    "title" : "func isStrictSubset(of: Self) -> Bool",
+                    "type" : "method"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/isstrictsuperset(of:)",
+                    "title" : "func isStrictSuperset(of: Self) -> Bool",
+                    "type" : "method"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/issubset(of:)",
+                    "title" : "func isSubset(of: Self) -> Bool",
+                    "type" : "method"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/issuperset(of:)",
+                    "title" : "func isSuperset(of: Self) -> Bool",
+                    "type" : "method"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/subtract(_:)",
+                    "title" : "func subtract(Self)",
+                    "type" : "method"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/subtracting(_:)",
+                    "title" : "func subtracting(Self) -> Self",
+                    "type" : "method"
+                  }
+                ],
+                "path" : "\/documentation\/mlxclipstral\/clipstraltowers\/setalgebra-implementations",
+                "title" : "SetAlgebra Implementations",
+                "type" : "collection"
+              }
+            ],
+            "path" : "\/documentation\/mlxclipstral\/clipstraltowers",
+            "title" : "ClipstralTowers",
+            "type" : "struct"
+          },
+          {
+            "children" : [
+              {
+                "title" : "Structures",
+                "type" : "groupMarker"
+              },
+              {
+                "children" : [
+                  {
+                    "title" : "Initializers",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/quantization-swift.struct\/init(from:)",
+                    "title" : "init(from: any Decoder) throws",
+                    "type" : "init"
+                  },
+                  {
+                    "title" : "Instance Properties",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/quantization-swift.struct\/bits",
+                    "title" : "var bits: Int",
+                    "type" : "property"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/quantization-swift.struct\/groupsize",
+                    "title" : "var groupSize: Int",
+                    "type" : "property"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/quantization-swift.struct\/mode",
+                    "title" : "var mode: QuantizationMode",
+                    "type" : "property"
+                  }
+                ],
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/quantization-swift.struct",
+                "title" : "ClipstralConfiguration.Quantization",
+                "type" : "struct"
+              },
+              {
+                "title" : "Initializers",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/init(from:)",
+                "title" : "init(from: any Decoder) throws",
+                "type" : "init"
+              },
+              {
+                "title" : "Instance Properties",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/eostokenid",
+                "title" : "var eosTokenId: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/gridunit",
+                "title" : "var gridUnit: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/lnpre",
+                "title" : "var lnPre: Bool",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/logitscaleinit",
+                "title" : "var logitScaleInit: Float",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/numchannels",
+                "title" : "var numChannels: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/patchsize",
+                "title" : "var patchSize: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/projectiondim",
+                "title" : "var projectionDim: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/quantization-swift.property",
+                "title" : "var quantization: Quantization?",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/spatialmergesize",
+                "title" : "var spatialMergeSize: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/temporalmlpratio",
+                "title" : "var temporalMlpRatio: Float",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/temporalnumattentionheads",
+                "title" : "var temporalNumAttentionHeads: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/temporalnumhiddenlayers",
+                "title" : "var temporalNumHiddenLayers: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/temporalropetheta",
+                "title" : "var temporalRopeTheta: Float",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/textdim",
+                "title" : "var textDim: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/textheaddim",
+                "title" : "var textHeadDim: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/textintermediatesize",
+                "title" : "var textIntermediateSize: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/textnormeps",
+                "title" : "var textNormEps: Float",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/textnumattentionheads",
+                "title" : "var textNumAttentionHeads: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/textnumhiddenlayers",
+                "title" : "var textNumHiddenLayers: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/textropetheta",
+                "title" : "var textRopeTheta: Float",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/textvocabsize",
+                "title" : "var textVocabSize: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/visiondim",
+                "title" : "var visionDim: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/visionheaddim",
+                "title" : "var visionHeadDim: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/visionintermediatesize",
+                "title" : "var visionIntermediateSize: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/visionnormeps",
+                "title" : "var visionNormEps: Float",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/visionnumattentionheads",
+                "title" : "var visionNumAttentionHeads: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/visionnumhiddenlayers",
+                "title" : "var visionNumHiddenLayers: Int",
+                "type" : "property"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration\/visionropetheta",
+                "title" : "var visionRopeTheta: Float",
+                "type" : "property"
+              }
+            ],
+            "path" : "\/documentation\/mlxclipstral\/clipstralconfiguration",
+            "title" : "ClipstralConfiguration",
+            "type" : "struct"
+          },
+          {
+            "path" : "\/documentation\/mlxclipstral\/resolvemodeldirectory(repo:)",
+            "title" : "func resolveModelDirectory(repo: String) async throws -> URL",
+            "type" : "func"
+          },
+          {
+            "title" : "Errors",
+            "type" : "groupMarker"
+          },
+          {
+            "children" : [
+              {
+                "title" : "Enumeration Cases",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralerror\/invalidinput(_:)",
+                "title" : "case invalidInput(String)",
+                "type" : "case"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralerror\/towernotloaded(_:)",
+                "title" : "case towerNotLoaded(String)",
+                "type" : "case"
+              },
+              {
+                "title" : "Instance Properties",
+                "type" : "groupMarker"
+              },
+              {
+                "path" : "\/documentation\/mlxclipstral\/clipstralerror\/errordescription",
+                "title" : "var errorDescription: String?",
+                "type" : "property"
+              },
+              {
+                "title" : "Default Implementations",
+                "type" : "groupMarker"
+              },
+              {
+                "children" : [
+                  {
+                    "title" : "Instance Properties",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstralerror\/localizeddescription",
+                    "title" : "var localizedDescription: String",
+                    "type" : "property"
+                  }
+                ],
+                "path" : "\/documentation\/mlxclipstral\/clipstralerror\/error-implementations",
+                "title" : "Error Implementations",
+                "type" : "collection"
+              },
+              {
+                "children" : [
+                  {
+                    "title" : "Instance Properties",
+                    "type" : "groupMarker"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstralerror\/failurereason",
+                    "title" : "var failureReason: String?",
+                    "type" : "property"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstralerror\/helpanchor",
+                    "title" : "var helpAnchor: String?",
+                    "type" : "property"
+                  },
+                  {
+                    "path" : "\/documentation\/mlxclipstral\/clipstralerror\/recoverysuggestion",
+                    "title" : "var recoverySuggestion: String?",
+                    "type" : "property"
+                  }
+                ],
+                "path" : "\/documentation\/mlxclipstral\/clipstralerror\/localizederror-implementations",
+                "title" : "LocalizedError Implementations",
+                "type" : "collection"
+              }
+            ],
+            "path" : "\/documentation\/mlxclipstral\/clipstralerror",
+            "title" : "ClipstralError",
+            "type" : "enum"
+          }
+        ],
+        "path" : "\/documentation\/mlxclipstral",
+        "title" : "MLXClipstral",
+        "type" : "module"
+      }
+    ]
+  },
+  "schemaVersion" : {
+    "major" : 0,
+    "minor" : 1,
+    "patch" : 2
+  }
+}

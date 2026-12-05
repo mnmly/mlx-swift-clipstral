@@ -1,0 +1,3904 @@
+[
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralModel\/temperature"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "The trained CLIP temperature, exp(logit_scale), for turning cosines into logits. ",
+    "summary" : "The trained CLIP temperature, exp(logit_scale), for turning cosines into logits.",
+    "title" : "temperature"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/visionNumHiddenLayers"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "visionNumHiddenLayers"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/visionNormEps"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "visionNormEps"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/load(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Resolves the checkpoint (downloading it on first use), loads weights and the tokenizer. ",
+    "summary" : "Resolves the checkpoint (downloading it on first use), loads weights and the tokenizer.",
+    "title" : "load(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "article",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/Equatable-Implementations"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "",
+    "summary" : "",
+    "title" : "Equatable Implementations"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageProcessor\/validate()"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Validates the configuration (fixed-size transforms must tile the ViT). ",
+    "summary" : "Validates the configuration (fixed-size transforms must tile the ViT).",
+    "title" : "validate()"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/TextProcessor\/load(directory:eosTokenId:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Loads tokenizer.json \/ tokenizer_config.json from a checkpoint directory. ",
+    "summary" : "Loads tokenizer.json \/ tokenizer_config.json from a checkpoint directory.",
+    "title" : "load(directory:eosTokenId:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/TextProcessor\/eosTokenId"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "<\/s> (2): the pooled position; every sequence must contain it. ",
+    "summary" : "<\/s> (2): the pooled position; every sequence must contain it.",
+    "title" : "eosTokenId"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageProcessor\/gridUnit"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "patch_size · spatial_merge_size. ",
+    "summary" : "patch_size · spatial_merge_size.",
+    "title" : "gridUnit"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/dimension"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Embedding width (1024). ",
+    "summary" : "Embedding width (1024).",
+    "title" : "dimension"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralModel\/verifiedRevision"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Revision this port was verified against. ",
+    "summary" : "Revision this port was verified against.",
+    "title" : "verifiedRevision"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/Quantization-swift.struct\/mode"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "affine (default), mxfp4, mxfp8 or nvfp4. ",
+    "summary" : "affine (default), mxfp4, mxfp8 or nvfp4.",
+    "title" : "mode"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/formSymmetricDifference(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from OptionSet.formSymmetricDifference(_:). ",
+    "summary" : "Inherited from OptionSet.formSymmetricDifference(_:).",
+    "title" : "formSymmetricDifference(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/TextProcessor\/init(tokenizer:eosTokenId:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "  A tokenizer loaded from the checkpoint. The pooled token id (<\/s>, 2).",
+    "summary" : "",
+    "title" : "init(tokenizer:eosTokenId:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/PixelValues\/height"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Height in pixels (a multiple of 28). ",
+    "summary" : "Height in pixels (a multiple of 28).",
+    "title" : "height"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/symmetricDifference(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from OptionSet.symmetricDifference(_:). ",
+    "summary" : "Inherited from OptionSet.symmetricDifference(_:).",
+    "title" : "symmetricDifference(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/similarity(_:_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Dot product of two unit vectors (their cosine similarity). ",
+    "summary" : "Dot product of two unit vectors (their cosine similarity).",
+    "title" : "similarity(_:_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralModel\/towers"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "The towers that were built and loaded. ",
+    "summary" : "The towers that were built and loaded.",
+    "title" : "towers"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/textRopeTheta"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "textRopeTheta"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/model"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "The loaded network. ",
+    "summary" : "The loaded network.",
+    "title" : "model"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/contains(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from OptionSet.contains(_:). ",
+    "summary" : "Inherited from OptionSet.contains(_:).",
+    "title" : "contains(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "article",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/Kind\/Equatable-Implementations"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "",
+    "summary" : "",
+    "title" : "Equatable Implementations"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralInput"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "One item to embed. Each input is embedded on its own (no joint text+image encoding). ",
+    "summary" : "One item to embed. Each input is embedded on its own (no joint text+image encoding).",
+    "title" : "ClipstralInput"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/TextBatch\/inputIds"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "[B, L] token ids. ",
+    "summary" : "[B, L] token ids.",
+    "title" : "inputIds"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/LoadError\/helpAnchor"
+      },
+      "type" : "topLevelPage"
+    },
+    "platforms" : [
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "iOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "iPadOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "Mac Catalyst",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "10.10",
+        "name" : "macOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "9.0",
+        "name" : "tvOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "2.0",
+        "name" : "watchOS",
+        "unavailable" : false
+      }
+    ],
+    "rawIndexableTextContent" : "Inherited from LocalizedError.helpAnchor. ",
+    "summary" : "Inherited from LocalizedError.helpAnchor.",
+    "title" : "helpAnchor"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/TextBatch"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Tokenized, right-padded text batch for textEmbeddings(inputIds:attentionMask:normalize:). ",
+    "summary" : "Tokenized, right-padded text batch for textEmbeddings(inputIds:attentionMask:normalize:).",
+    "title" : "TextBatch"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralModel\/defaultRepo"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Hugging Face repo of the official checkpoint (PyTorch layout, bfloat16; loaded as-is). ",
+    "summary" : "Hugging Face repo of the official checkpoint (PyTorch layout, bfloat16; loaded as-is).",
+    "title" : "defaultRepo"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Decodes image and video files into RGBImage values with ImageIO and AVFoundation. ",
+    "summary" : "Decodes image and video files into RGBImage values with ImageIO and AVFoundation.",
+    "title" : "MediaLoader"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralModel\/imageEmbeddings(_:)-gtg5"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Image embeddings for a batch of same-sized images (dense path).  [B, H, W, 3] normalized pixels; H and W multiples of 28.",
+    "summary" : "Image embeddings for a batch of same-sized images (dense path).",
+    "title" : "imageEmbeddings(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSessionConfiguration\/videoSize"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Video frames: keep_ratio at 224, as MistralContrastiveVideoProcessor. ",
+    "summary" : "Video frames: keep_ratio at 224, as MistralContrastiveVideoProcessor.",
+    "title" : "videoSize"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/patchSize"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "patchSize"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/init(rawValue:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from RawRepresentable.init(rawValue:). ",
+    "summary" : "Inherited from RawRepresentable.init(rawValue:).",
+    "title" : "init(rawValue:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/rawValue"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from RawRepresentable.rawValue. ",
+    "summary" : "Inherited from RawRepresentable.rawValue.",
+    "title" : "rawValue"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/textHeadDim"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "textHeadDim"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/isSuperset(of:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from SetAlgebra.isSuperset(of:). ",
+    "summary" : "Inherited from SetAlgebra.isSuperset(of:).",
+    "title" : "isSuperset(of:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/resolveModelDirectory(repo:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Newest complete snapshot of repo in the Hugging Face hub cache ($HF_HUB_CACHE, $HF_HOME\/hub or ~\/.cache\/huggingface\/hub), downloading it there if missing. ",
+    "summary" : "Newest complete snapshot of repo in the Hugging Face hub cache ($HF_HUB_CACHE, $HF_HOME\/hub or ~\/.cache\/huggingface\/hub), downloading it there if missing.",
+    "title" : "resolveModelDirectory(repo:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSessionConfiguration\/repo"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Hugging Face repo, resolved through the hub cache (downloaded if missing). ",
+    "summary" : "Hugging Face repo, resolved through the hub cache (downloaded if missing).",
+    "title" : "repo"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/hashValue"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from RawRepresentable.hashValue. ",
+    "summary" : "Inherited from RawRepresentable.hashValue.",
+    "title" : "hashValue"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/centerCrop"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Shortest side to size, then a centered size × size crop. size must be a multiple of 28. ",
+    "summary" : "Shortest side to size, then a centered size × size crop. size must be a multiple of 28.",
+    "title" : "ImageTransform.centerCrop"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/LoadError\/localizedDescription"
+      },
+      "type" : "topLevelPage"
+    },
+    "platforms" : [
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "iOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "iPadOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "Mac Catalyst",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "10.10",
+        "name" : "macOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "9.0",
+        "name" : "tvOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "2.0",
+        "name" : "watchOS",
+        "unavailable" : false
+      }
+    ],
+    "rawIndexableTextContent" : "Inherited from Error.localizedDescription. ",
+    "summary" : "Inherited from Error.localizedDescription.",
+    "title" : "localizedDescription"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/evenlySpacedIndices(frameCount:count:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Indices of count evenly spaced frames out of frameCount: np.linspace(0, frameCount - 1, count).round(), as the reference’s frame sampler. ",
+    "summary" : "Indices of count evenly spaced frames out of frameCount: np.linspace(0, frameCount - 1, count).round(), as the reference’s frame sampler.",
+    "title" : "evenlySpacedIndices(frameCount:count:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/!=(_:_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from Equatable.!=(_:_:). ",
+    "summary" : "Inherited from Equatable.!=(_:_:).",
+    "title" : "!=(_:_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/PreparedInput\/video(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Normalized pixels of each frame, all the same size. ",
+    "summary" : "Normalized pixels of each frame, all the same size.",
+    "title" : "ClipstralSession.PreparedInput.video(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/Quantization-swift.struct\/init(from:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from Decodable.init(from:). ",
+    "summary" : "Inherited from Decodable.init(from:).",
+    "title" : "init(from:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSessionConfiguration\/imageBatchSize"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Most same-sized images per forward pass. ",
+    "summary" : "Most same-sized images per forward pass.",
+    "title" : "imageBatchSize"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSessionConfiguration\/textBatchSize"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Most texts per forward pass. ",
+    "summary" : "Most texts per forward pass.",
+    "title" : "textBatchSize"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/embed(texts:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Embeds texts (queries, captions, class prompts). ",
+    "summary" : "Embeds texts (queries, captions, class prompts).",
+    "title" : "embed(texts:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "article",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/RawRepresentable-Implementations"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "",
+    "summary" : "",
+    "title" : "RawRepresentable Implementations"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/RGBImage\/width"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Width in pixels. ",
+    "summary" : "Width in pixels.",
+    "title" : "width"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/image"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Preprocessing for images. ",
+    "summary" : "Preprocessing for images.",
+    "title" : "image"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/formIntersection(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from OptionSet.formIntersection(_:). ",
+    "summary" : "Inherited from OptionSet.formIntersection(_:).",
+    "title" : "formIntersection(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/update(with:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from OptionSet.update(with:). ",
+    "summary" : "Inherited from OptionSet.update(with:).",
+    "title" : "update(with:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralError"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Errors from the model and session. ",
+    "summary" : "Errors from the model and session.",
+    "title" : "ClipstralError"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/TextProcessor\/tokenizer"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "The checkpoint’s tokenizer (swift-transformers). ",
+    "summary" : "The checkpoint’s tokenizer (swift-transformers).",
+    "title" : "tokenizer"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/vision"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "The ViT plus the temporal encoder (459M parameters), for images and video. ",
+    "summary" : "The ViT plus the temporal encoder (459M parameters), for images and video.",
+    "title" : "vision"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "How an image is fitted to the model’s input size. ",
+    "summary" : "How an image is fitted to the model’s input size.",
+    "title" : "ImageTransform"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSessionConfiguration\/dtype"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Weight dtype override (nil keeps the checkpoint’s bfloat16). ",
+    "summary" : "Weight dtype override (nil keeps the checkpoint’s bfloat16).",
+    "title" : "dtype"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/squash"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Both sides to size (aspect ratio distorted). size must be a multiple of 28. ",
+    "summary" : "Both sides to size (aspect ratio distorted). size must be a multiple of 28.",
+    "title" : "ImageTransform.squash"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/!=(_:_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from Equatable.!=(_:_:). ",
+    "summary" : "Inherited from Equatable.!=(_:_:).",
+    "title" : "!=(_:_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Which towers to build and load. Dropped towers’ weights are never materialized. ",
+    "summary" : "Which towers to build and load. Dropped towers’ weights are never materialized.",
+    "title" : "ClipstralTowers"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/spatialMergeSize"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "spatialMergeSize"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageProcessor\/size"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Target side in pixels. ",
+    "summary" : "Target side in pixels.",
+    "title" : "size"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/projectionDim"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Shared embedding width (1024). ",
+    "summary" : "Shared embedding width (1024).",
+    "title" : "projectionDim"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/RGBImage\/pixels"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "width · height · 3 bytes, row-major RGB. ",
+    "summary" : "width · height · 3 bytes, row-major RGB.",
+    "title" : "pixels"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/init(from:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from Decodable.init(from:). ",
+    "summary" : "Inherited from Decodable.init(from:).",
+    "title" : "init(from:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/numChannels"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "numChannels"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/visionHeadDim"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "visionHeadDim"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageProcessor\/transform"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Fit mode. ",
+    "summary" : "Fit mode.",
+    "title" : "transform"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/PreparedInput\/text(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Token ids with <s> and <\/s>. ",
+    "summary" : "Token ids with <s> and <\/s>.",
+    "title" : "ClipstralSession.PreparedInput.text(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/probabilities(query:candidates:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Softmax over temperature · cosine, the model’s calibrated zero-shot probabilities. ",
+    "summary" : "Softmax over temperature · cosine, the model’s calibrated zero-shot probabilities.",
+    "title" : "probabilities(query:candidates:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralError\/helpAnchor"
+      },
+      "type" : "topLevelPage"
+    },
+    "platforms" : [
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "iOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "iPadOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "Mac Catalyst",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "10.10",
+        "name" : "macOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "9.0",
+        "name" : "tvOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "2.0",
+        "name" : "watchOS",
+        "unavailable" : false
+      }
+    ],
+    "rawIndexableTextContent" : "Inherited from LocalizedError.helpAnchor. ",
+    "summary" : "Inherited from LocalizedError.helpAnchor.",
+    "title" : "helpAnchor"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/TextProcessor\/batch(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Right-pads token sequences into one batch. ",
+    "summary" : "Right-pads token sequences into one batch.",
+    "title" : "batch(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/kind(of:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Media kind from the file’s type, or nil for anything else. ",
+    "summary" : "Media kind from the file’s type, or nil for anything else.",
+    "title" : "kind(of:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/visionIntermediateSize"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "visionIntermediateSize"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralModel\/configuration"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Hyperparameters from config.json. ",
+    "summary" : "Hyperparameters from config.json.",
+    "title" : "configuration"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/prototype(prompts:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "A class prototype from several prompts: raw text projections averaged, then L2-normalized, as the upstream zero-shot evaluator builds them. ",
+    "summary" : "A class prototype from several prompts: raw text projections averaged, then L2-normalized, as the upstream zero-shot evaluator builds them.",
+    "title" : "prototype(prompts:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/textIntermediateSize"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "textIntermediateSize"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/LoadError"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Decoding failures. ",
+    "summary" : "Decoding failures.",
+    "title" : "MediaLoader.LoadError"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralInput\/video(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Frames in temporal order (16 evenly spaced frames upstream; see video(_:frameCount:)). ",
+    "summary" : "Frames in temporal order (16 evenly spaced frames upstream; see video(_:frameCount:)).",
+    "title" : "ClipstralInput.video(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/text"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Tokenizer for text inputs. ",
+    "summary" : "Tokenizer for text inputs.",
+    "title" : "text"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/textVocabSize"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "textVocabSize"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/remove(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from OptionSet.remove(_:). ",
+    "summary" : "Inherited from OptionSet.remove(_:).",
+    "title" : "remove(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/RGBImage\/height"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Height in pixels. ",
+    "summary" : "Height in pixels.",
+    "title" : "height"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageProcessor\/mean"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "CLIP normalization mean (RGB). ",
+    "summary" : "CLIP normalization mean (RGB).",
+    "title" : "mean"
+  },
+  {
+    "headings" : [
+      "Discussion"
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/RGBImage\/init(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Decodes image into RGB bytes without color conversion when it is already RGB (matching PIL’s convert(\"RGB\")), otherwise via sRGB. Alpha is dropped.  Discussion Some RGB spaces can’t back an 8-bit bitmap context (input-only ICC profiles, extended-range spaces); those images are converted to sRGB instead.",
+    "summary" : "Decodes image into RGB bytes without color conversion when it is already RGB (matching PIL’s convert(\"RGB\")), otherwise via sRGB. Alpha is dropped.",
+    "title" : "init(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/TextBatch\/attentionMask"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "[B, L], 1 for tokens and 0 for padding. ",
+    "summary" : "[B, L], 1 for tokens and 0 for padding.",
+    "title" : "attentionMask"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralError\/recoverySuggestion"
+      },
+      "type" : "topLevelPage"
+    },
+    "platforms" : [
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "iOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "iPadOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "Mac Catalyst",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "10.10",
+        "name" : "macOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "9.0",
+        "name" : "tvOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "2.0",
+        "name" : "watchOS",
+        "unavailable" : false
+      }
+    ],
+    "rawIndexableTextContent" : "Inherited from LocalizedError.recoverySuggestion. ",
+    "summary" : "Inherited from LocalizedError.recoverySuggestion.",
+    "title" : "recoverySuggestion"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/makeFromRawAttachmentValue(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "platforms" : [
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "iOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "iPadOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "Mac Catalyst",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "macOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "tvOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "visionOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "watchOS",
+        "unavailable" : false
+      }
+    ],
+    "rawIndexableTextContent" : "Inherited from RawRepresentable.makeFromRawAttachmentValue(_:). ",
+    "summary" : "Inherited from RawRepresentable.makeFromRawAttachmentValue(_:).",
+    "title" : "makeFromRawAttachmentValue(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "article",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/SetAlgebra-Implementations"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "",
+    "summary" : "",
+    "title" : "SetAlgebra Implementations"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralInput\/image(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "ClipstralInput.image(_:)"
+  },
+  {
+    "headings" : [
+      "Discussion"
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/video(_:frameCount:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Decodes frameCount evenly spaced frames (default 16, as upstream training and evaluation).  Discussion Frames are indexed by decode order over the whole track, like OpenCV’s CAP_PROP_POS_FRAMES seek in the reference reader; only the selected frames are kept in memory.",
+    "summary" : "Decodes frameCount evenly spaced frames (default 16, as upstream training and evaluation).",
+    "title" : "video(_:frameCount:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageProcessor\/video"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Video frames: keep_ratio at 224 px, as MistralContrastiveVideoProcessor. ",
+    "summary" : "Video frames: keep_ratio at 224 px, as MistralContrastiveVideoProcessor.",
+    "title" : "video"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/formUnion(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from OptionSet.formUnion(_:). ",
+    "summary" : "Inherited from OptionSet.formUnion(_:).",
+    "title" : "formUnion(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/Kind\/video"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "MediaLoader.Kind.video"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/TextBatch\/length"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Padded length. ",
+    "summary" : "Padded length.",
+    "title" : "length"
+  },
+  {
+    "headings" : [
+      "Discussion"
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/TextProcessor\/encode(_:maxTokens:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Token ids with <s> and <\/s>, as tokenizer(text).input_ids.  Discussion The model has no fixed context limit; maxTokens truncates long inputs while keeping the trailing <\/s> (which the embedding is read from).",
+    "summary" : "Token ids with <s> and <\/s>, as tokenizer(text).input_ids.",
+    "title" : "encode(_:maxTokens:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/insert(_:)-64020"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from OptionSet.insert(_:). ",
+    "summary" : "Inherited from OptionSet.insert(_:).",
+    "title" : "insert(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "article",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/LoadError\/LocalizedError-Implementations"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "",
+    "summary" : "",
+    "title" : "LocalizedError Implementations"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSessionConfiguration\/directory"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Explicit checkpoint directory; overrides repo. ",
+    "summary" : "Explicit checkpoint directory; overrides repo.",
+    "title" : "directory"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/LoadError\/noVideoTrack(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "MediaLoader.LoadError.noVideoTrack(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "article",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralError\/Error-Implementations"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "",
+    "summary" : "",
+    "title" : "Error Implementations"
+  },
+  {
+    "headings" : [
+      "Discussion"
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/forward(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "One forward pass over a homogeneous batch of prepared inputs: all texts, same-sized images, or videos (each clip encoded on its own). Returns lazy [N, 1024] unit vectors.  Inputs from prepare(_:), all of the same kind (and size, for images). Discussion Lower-level than embed(_:), which batches mixed inputs for you; useful for timing.",
+    "summary" : "One forward pass over a homogeneous batch of prepared inputs: all texts, same-sized images, or videos (each clip encoded on its own). Returns lazy [N, 1024] unit vectors.",
+    "title" : "forward(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/visionNumAttentionHeads"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "visionNumAttentionHeads"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/image(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Decodes the first image in url (EXIF orientation is not applied, like PIL’s open). ",
+    "summary" : "Decodes the first image in url (EXIF orientation is not applied, like PIL’s open).",
+    "title" : "image(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralError\/localizedDescription"
+      },
+      "type" : "topLevelPage"
+    },
+    "platforms" : [
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "iOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "iPadOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "Mac Catalyst",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "10.10",
+        "name" : "macOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "9.0",
+        "name" : "tvOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "2.0",
+        "name" : "watchOS",
+        "unavailable" : false
+      }
+    ],
+    "rawIndexableTextContent" : "Inherited from Error.localizedDescription. ",
+    "summary" : "Inherited from Error.localizedDescription.",
+    "title" : "localizedDescription"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/LoadError\/unreadable(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "MediaLoader.LoadError.unreadable(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageProcessor\/init(transform:size:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "  Fit mode; preprocessor_config.json uses ImageTransform.keepRatio. Target side in pixels (448 for images, 224 for video frames upstream).",
+    "summary" : "",
+    "title" : "init(transform:size:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/subtracting(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from SetAlgebra.subtracting(_:). ",
+    "summary" : "Inherited from SetAlgebra.subtracting(_:).",
+    "title" : "subtracting(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/eosTokenId"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Token id the text embedding is read from (<\/s>). ",
+    "summary" : "Token id the text embedding is read from (<\/s>).",
+    "title" : "eosTokenId"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/PreparedInput\/image(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Normalized pixels of one image. ",
+    "summary" : "Normalized pixels of one image.",
+    "title" : "ClipstralSession.PreparedInput.image(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "article",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/RawRepresentable-Implementations"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "",
+    "summary" : "",
+    "title" : "RawRepresentable Implementations"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/TextBatch\/inputIdsArray"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "inputIds as a [count, length] array. ",
+    "summary" : "inputIds as a [count, length] array.",
+    "title" : "inputIdsArray"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralError\/towerNotLoaded(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "The call needs a tower the model was loaded without (see ClipstralTowers). ",
+    "summary" : "The call needs a tower the model was loaded without (see ClipstralTowers).",
+    "title" : "ClipstralError.towerNotLoaded(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/subtract(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from SetAlgebra.subtract(_:). ",
+    "summary" : "Inherited from SetAlgebra.subtract(_:).",
+    "title" : "subtract(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralModel\/textEmbeddings(inputIds:attentionMask:normalize:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Text embeddings (get_text_features).  [B, L] token ids, right-padded; each row must contain the EOS token. [B, L], 1 for tokens and 0 for padding; nil when no row is padded. false returns the raw projection (e.g. to average several prompt projections into a class prototype before normalizing).",
+    "summary" : "Text embeddings (get_text_features).",
+    "title" : "textEmbeddings(inputIds:attentionMask:normalize:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/textDim"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "textDim"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/init()"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from OptionSet.init(). ",
+    "summary" : "Inherited from OptionSet.init().",
+    "title" : "init()"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/TextProcessor\/padTokenId"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "<pad> (11). ",
+    "summary" : "<pad> (11).",
+    "title" : "padTokenId"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/makeFromRawAttachmentValue(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "platforms" : [
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "iOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "iPadOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "Mac Catalyst",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "macOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "tvOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "visionOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "watchOS",
+        "unavailable" : false
+      }
+    ],
+    "rawIndexableTextContent" : "Inherited from RawRepresentable.makeFromRawAttachmentValue(_:). ",
+    "summary" : "Inherited from RawRepresentable.makeFromRawAttachmentValue(_:).",
+    "title" : "makeFromRawAttachmentValue(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/Quantization-swift.struct\/groupSize"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Weights per scale (64 affine, 32 mx-fp, 16 nv-fp). ",
+    "summary" : "Weights per scale (64 affine, 32 mx-fp, 16 nv-fp).",
+    "title" : "groupSize"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/embed(videos:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Embeds videos, each given as its frames in temporal order. ",
+    "summary" : "Embeds videos, each given as its frames in temporal order.",
+    "title" : "embed(videos:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSessionConfiguration\/towers"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Towers to load: a text-only search index can skip the 459M-parameter vision side. ",
+    "summary" : "Towers to load: a text-only search index can skip the 459M-parameter vision side.",
+    "title" : "towers"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/intersection(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from OptionSet.intersection(_:). ",
+    "summary" : "Inherited from OptionSet.intersection(_:).",
+    "title" : "intersection(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/RGBImage\/init(width:height:pixels:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Wraps raw RGB bytes (e.g. decoded elsewhere, for bit-level agreement with another pipeline).  Width in pixels. Height in pixels. width · height · 3 bytes, row-major RGB.",
+    "summary" : "Wraps raw RGB bytes (e.g. decoded elsewhere, for bit-level agreement with another pipeline).",
+    "title" : "init(width:height:pixels:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/temporalNumHiddenLayers"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "0 for checkpoints without a video encoder. ",
+    "summary" : "0 for checkpoints without a video encoder.",
+    "title" : "temporalNumHiddenLayers"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/clearCache()"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Releases MLX’s cached buffers (call between large jobs). ",
+    "summary" : "Releases MLX’s cached buffers (call between large jobs).",
+    "title" : "clearCache()"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageProcessor\/std"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "CLIP normalization standard deviation (RGB). ",
+    "summary" : "CLIP normalization standard deviation (RGB).",
+    "title" : "std"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/PixelValues"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Normalized pixels for one image, [height, width, 3] float32 row-major. ",
+    "summary" : "Normalized pixels for one image, [height, width, 3] float32 row-major.",
+    "title" : "PixelValues"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/text"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "The text tower (783M parameters). ",
+    "summary" : "The text tower (783M parameters).",
+    "title" : "text"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/isStrictSuperset(of:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from SetAlgebra.isStrictSuperset(of:). ",
+    "summary" : "Inherited from SetAlgebra.isStrictSuperset(of:).",
+    "title" : "isStrictSuperset(of:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/isStrictSubset(of:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from SetAlgebra.isStrictSubset(of:). ",
+    "summary" : "Inherited from SetAlgebra.isStrictSubset(of:).",
+    "title" : "isStrictSubset(of:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "article",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/LoadError\/Error-Implementations"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "",
+    "summary" : "",
+    "title" : "Error Implementations"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSessionConfiguration\/lookahead"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inputs loaded and preprocessed ahead of the GPU in embed(count:load:onResult:). ",
+    "summary" : "Inputs loaded and preprocessed ahead of the GPU in embed(count:load:onResult:).",
+    "title" : "lookahead"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "article",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/Equatable-Implementations"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "",
+    "summary" : "",
+    "title" : "Equatable Implementations"
+  },
+  {
+    "headings" : [
+      "Discussion"
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/embed(count:load:onResult:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Embeds count inputs produced lazily by load, streaming results as batches finish.  Number of inputs; load is called once for each index in 0 ..< count. Produces input index (e.g. decodes a file with MediaLoader). Called once per index, in completion order, with the unit vector or the error. Discussion Built for indexing large collections: only a lookahead window is decoded in memory, CPU loading\/preprocessing of the next window overlaps GPU work on the current one, inputs are batched by modality (texts by length, images by size), and a failing input is reported for its index without stopping the run. CancellationError if the calling task is cancelled.",
+    "summary" : "Embeds count inputs produced lazily by load, streaming results as batches finish.",
+    "title" : "embed(count:load:onResult:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/temporalMlpRatio"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "temporalMlpRatio"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralModel\/supportsVideo"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Whether the checkpoint has a temporal encoder (video support). ",
+    "summary" : "Whether the checkpoint has a temporal encoder (video support).",
+    "title" : "supportsVideo"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/hash(into:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from RawRepresentable.hash(into:). ",
+    "summary" : "Inherited from RawRepresentable.hash(into:).",
+    "title" : "hash(into:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/PreparedInput"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "An input after tokenization \/ preprocessing, ready to batch. ",
+    "summary" : "An input after tokenization \/ preprocessing, ready to batch.",
+    "title" : "ClipstralSession.PreparedInput"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSessionConfiguration\/cacheLimit"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Bound on MLX’s reusable buffer cache in bytes (nil = MLX default, which grows with every new input shape). ",
+    "summary" : "Bound on MLX’s reusable buffer cache in bytes (nil = MLX default, which grows with every new input shape).",
+    "title" : "cacheLimit"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/embed(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Embeds inputs, returning one unit vector per input in input order. ",
+    "summary" : "Embeds inputs, returning one unit vector per input in input order.",
+    "title" : "embed(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralError\/errorDescription"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from LocalizedError.errorDescription. ",
+    "summary" : "Inherited from LocalizedError.errorDescription.",
+    "title" : "errorDescription"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralError\/failureReason"
+      },
+      "type" : "topLevelPage"
+    },
+    "platforms" : [
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "iOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "iPadOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "Mac Catalyst",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "10.10",
+        "name" : "macOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "9.0",
+        "name" : "tvOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "2.0",
+        "name" : "watchOS",
+        "unavailable" : false
+      }
+    ],
+    "rawIndexableTextContent" : "Inherited from LocalizedError.failureReason. ",
+    "summary" : "Inherited from LocalizedError.failureReason.",
+    "title" : "failureReason"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/init(arrayLiteral:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from SetAlgebra.init(arrayLiteral:). ",
+    "summary" : "Inherited from SetAlgebra.init(arrayLiteral:).",
+    "title" : "init(arrayLiteral:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralError\/invalidInput(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "The input is malformed (empty batch, wrong shape, bad configuration). ",
+    "summary" : "The input is malformed (empty batch, wrong shape, bad configuration).",
+    "title" : "ClipstralError.invalidInput(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/all"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Both towers. ",
+    "summary" : "Both towers.",
+    "title" : "all"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/isDisjoint(with:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from SetAlgebra.isDisjoint(with:). ",
+    "summary" : "Inherited from SetAlgebra.isDisjoint(with:).",
+    "title" : "isDisjoint(with:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSessionConfiguration\/imageTransform"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Image fit mode and size (preprocessor_config.json: keep_ratio at 448). ",
+    "summary" : "Image fit mode and size (preprocessor_config.json: keep_ratio at 448).",
+    "title" : "imageTransform"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/embed(images:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Embeds images. ",
+    "summary" : "Embeds images.",
+    "title" : "embed(images:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/rawAttachmentValueRepresentation"
+      },
+      "type" : "topLevelPage"
+    },
+    "platforms" : [
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "iOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "iPadOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "Mac Catalyst",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "macOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "tvOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "visionOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "watchOS",
+        "unavailable" : false
+      }
+    ],
+    "rawIndexableTextContent" : "Inherited from RawRepresentable.rawAttachmentValueRepresentation. ",
+    "summary" : "Inherited from RawRepresentable.rawAttachmentValueRepresentation.",
+    "title" : "rawAttachmentValueRepresentation"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/configuration"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "The settings the session was loaded with. ",
+    "summary" : "The settings the session was loaded with.",
+    "title" : "configuration"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSessionConfiguration\/maxTextTokens"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Truncate texts longer than this many tokens (keeping <\/s>); nil = no limit, as upstream. ",
+    "summary" : "Truncate texts longer than this many tokens (keeping <\/s>); nil = no limit, as upstream.",
+    "title" : "maxTextTokens"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/textNumAttentionHeads"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "textNumAttentionHeads"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/visionDim"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "visionDim"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSessionConfiguration"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "All knobs for a session. The defaults reproduce the upstream processor and model card. ",
+    "summary" : "All knobs for a session. The defaults reproduce the upstream processor and model card.",
+    "title" : "ClipstralSessionConfiguration"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/RGBImage"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "An 8-bit RGB raster in row-major [height, width, 3] order. ",
+    "summary" : "An 8-bit RGB raster in row-major [height, width, 3] order.",
+    "title" : "RGBImage"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/isEmpty"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from SetAlgebra.isEmpty. ",
+    "summary" : "Inherited from SetAlgebra.isEmpty.",
+    "title" : "isEmpty"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralModel\/init(_:towers:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Builds an unloaded model; use load(directory:towers:dtype:) to read a checkpoint.  Hyperparameters. Towers to build.",
+    "summary" : "Builds an unloaded model; use load(directory:towers:dtype:) to read a checkpoint.",
+    "title" : "init(_:towers:)"
+  },
+  {
+    "headings" : [
+      "Discussion"
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralModel\/imageEmbeddings(_:)-32xdr"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Image embeddings for images of any (per-image) size, in input order.  [H, W, 3] (or [1, H, W, 3]) normalized pixels. Discussion Same-sized images are batched together, as upstream forward_packed, which is exactly the block-diagonal attention of the packed reference.",
+    "summary" : "Image embeddings for images of any (per-image) size, in input order.",
+    "title" : "imageEmbeddings(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralInput\/text(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "ClipstralInput.text(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/lnPre"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "lnPre"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "article",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralError\/LocalizedError-Implementations"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "",
+    "summary" : "",
+    "title" : "LocalizedError Implementations"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/isSubset(of:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from SetAlgebra.isSubset(of:). ",
+    "summary" : "Inherited from SetAlgebra.isSubset(of:).",
+    "title" : "isSubset(of:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/visionRopeTheta"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "visionRopeTheta"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/insert(_:)-4aw11"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from OptionSet.insert(_:). ",
+    "summary" : "Inherited from OptionSet.insert(_:).",
+    "title" : "insert(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/textNumHiddenLayers"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "textNumHiddenLayers"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/Kind\/!=(_:_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from Equatable.!=(_:_:). ",
+    "summary" : "Inherited from Equatable.!=(_:_:).",
+    "title" : "!=(_:_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageProcessor"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Image preprocessing of MistralContrastiveImageProcessor (OpenCV INTER_AREA resize). ",
+    "summary" : "Image preprocessing of MistralContrastiveImageProcessor (OpenCV INTER_AREA resize).",
+    "title" : "ImageProcessor"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/TextBatch\/attentionMaskArray"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "attentionMask as a [count, length] array. ",
+    "summary" : "attentionMask as a [count, length] array.",
+    "title" : "attentionMaskArray"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/gridUnit"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Image sides must be multiples of this (patchSize · spatialMergeSize = 28). ",
+    "summary" : "Image sides must be multiples of this (patchSize · spatialMergeSize = 28).",
+    "title" : "gridUnit"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/temporalRopeTheta"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "temporalRopeTheta"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/PixelValues\/width"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Width in pixels (a multiple of 28). ",
+    "summary" : "Width in pixels (a multiple of 28).",
+    "title" : "width"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSessionConfiguration\/maxBatchTokens"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Most padded positions per text forward pass (texts × longest). ",
+    "summary" : "Most padded positions per text forward pass (texts × longest).",
+    "title" : "maxBatchTokens"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/LoadError\/errorDescription"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from LocalizedError.errorDescription. ",
+    "summary" : "Inherited from LocalizedError.errorDescription.",
+    "title" : "errorDescription"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "article",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/OptionSet-Implementations"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "",
+    "summary" : "",
+    "title" : "OptionSet Implementations"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/LoadError\/recoverySuggestion"
+      },
+      "type" : "topLevelPage"
+    },
+    "platforms" : [
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "iOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "iPadOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "Mac Catalyst",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "10.10",
+        "name" : "macOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "9.0",
+        "name" : "tvOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "2.0",
+        "name" : "watchOS",
+        "unavailable" : false
+      }
+    ],
+    "rawIndexableTextContent" : "Inherited from LocalizedError.recoverySuggestion. ",
+    "summary" : "Inherited from LocalizedError.recoverySuggestion.",
+    "title" : "recoverySuggestion"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/Quantization-swift.struct\/bits"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Bits per weight. ",
+    "summary" : "Bits per weight.",
+    "title" : "bits"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/quantization-swift.property"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Present in MLX quantized conversions (e.g. nativ-community’s 4\/5\/6\/8-bit, mxfp4\/8, nvfp4). ",
+    "summary" : "Present in MLX quantized conversions (e.g. nativ-community’s 4\/5\/6\/8-bit, mxfp4\/8, nvfp4).",
+    "title" : "quantization"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/TextProcessor"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Tokenizer wrapper for Clipstral’s text tower. ",
+    "summary" : "Tokenizer wrapper for Clipstral’s text tower.",
+    "title" : "TextProcessor"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageProcessor\/callAsFunction(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Resizes and normalizes image. ",
+    "summary" : "Resizes and normalizes image.",
+    "title" : "callAsFunction(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ImageTransform\/keepRatio"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Longest side to size, aspect ratio kept, each side rounded up to a multiple of 28. The default; per-image sizes vary. ",
+    "summary" : "Longest side to size, aspect ratio kept, each side rounded up to a multiple of 28. The default; per-image sizes vary.",
+    "title" : "ImageTransform.keepRatio"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/Quantization-swift.struct"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "config.json quantization: applies to every module the checkpoint ships .scales for. ",
+    "summary" : "config.json quantization: applies to every module the checkpoint ships .scales for.",
+    "title" : "ClipstralConfiguration.Quantization"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/PixelValues\/array"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "[height, width, 3] array for ClipstralModel. ",
+    "summary" : "[height, width, 3] array for ClipstralModel.",
+    "title" : "array"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/InputLoader"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Loads one input on demand; called concurrently, roughly one lookahead window ahead of the GPU. ",
+    "summary" : "Loads one input on demand; called concurrently, roughly one lookahead window ahead of the GPU.",
+    "title" : "ClipstralSession.InputLoader"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralModel\/videoEmbeddings(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Video embeddings, one per clip (get_video_features).  Each [T, H, W, 3] normalized frames, in temporal order.",
+    "summary" : "Video embeddings, one per clip (get_video_features).",
+    "title" : "videoEmbeddings(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/TextBatch\/count"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Number of sequences. ",
+    "summary" : "Number of sequences.",
+    "title" : "count"
+  },
+  {
+    "headings" : [
+      "Overview"
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Loads Clipstral once and embeds text, images and videos into one 1024-d space.  Overview The shared driver behind the clipstral CLI and any app frontend: it owns the model, the tokenizer, preprocessing and batching, and takes materialized media (RGBImage, decoded frames), never paths. Frontends decode files with MediaLoader after establishing any sandbox access they need. Every embedding is an L2-normalized [Float], so similarity(_:_:) is a cosine. @unchecked Sendable: one driver at a time (a CLI’s main task or an app’s single worker task). Do not call embed concurrently from two tasks.",
+    "summary" : "Loads Clipstral once and embeds text, images and videos into one 1024-d space.",
+    "title" : "ClipstralSession"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/logitScaleInit"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "logitScaleInit"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/rank(query:candidates:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Candidate indices sorted by descending similarity to query. ",
+    "summary" : "Candidate indices sorted by descending similarity to query.",
+    "title" : "rank(query:candidates:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/LoadError\/failureReason"
+      },
+      "type" : "topLevelPage"
+    },
+    "platforms" : [
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "iOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "iPadOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "8.0",
+        "name" : "Mac Catalyst",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "10.10",
+        "name" : "macOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "9.0",
+        "name" : "tvOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "2.0",
+        "name" : "watchOS",
+        "unavailable" : false
+      }
+    ],
+    "rawIndexableTextContent" : "Inherited from LocalizedError.failureReason. ",
+    "summary" : "Inherited from LocalizedError.failureReason.",
+    "title" : "failureReason"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSessionConfiguration\/imageSize"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Target image side in pixels (the longest side for ImageTransform.keepRatio). ",
+    "summary" : "Target image side in pixels (the longest side for ImageTransform.keepRatio).",
+    "title" : "imageSize"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/Kind\/image"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "MediaLoader.Kind.image"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/rawAttachmentValueRepresentation"
+      },
+      "type" : "topLevelPage"
+    },
+    "platforms" : [
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "iOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "iPadOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "Mac Catalyst",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "macOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "tvOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "visionOS",
+        "unavailable" : false
+      },
+      {
+        "beta" : false,
+        "deprecated" : false,
+        "introducedAt" : "27.0",
+        "name" : "watchOS",
+        "unavailable" : false
+      }
+    ],
+    "rawIndexableTextContent" : "Inherited from RawRepresentable.rawAttachmentValueRepresentation. ",
+    "summary" : "Inherited from RawRepresentable.rawAttachmentValueRepresentation.",
+    "title" : "rawAttachmentValueRepresentation"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/Kind"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "The kinds of media the loader recognizes. ",
+    "summary" : "The kinds of media the loader recognizes.",
+    "title" : "MediaLoader.Kind"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/MediaLoader\/LoadError\/noFrames(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "MediaLoader.LoadError.noFrames(_:)"
+  },
+  {
+    "headings" : [
+      "Overview",
+      "Checkpoints",
+      "Accuracy"
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Text, image and video embeddings with Mistral Multimodal Embed (“Clipstral”) on Apple silicon, in one 1024-dimensional space. Overview Clipstral is a dual encoder: a causal Mistral-style text tower pooled at the end-of-sequence token, and a 2D-RoPE vision transformer pooled with a global max. Videos add a 4-layer temporal encoder that attends across the tokens of all frames. Every input becomes one L2-normalized vector, so a dot product is a cosine similarity. Matching text and visuals land close together, which gives you text-to-image and text-to-video search, visual search, zero-shot classification and deduplication. ClipstralSession is the entry point. It loads the checkpoint (downloading mistralai\/Mistral-Multimodal-Embed-1B into the Hugging Face cache on first use), tokenizes and preprocesses inputs exactly like the reference processor, and batches forward passes.  Each input is embedded on its own. To combine modalities, embed them separately and average the vectors (late fusion). For class names, prototype(prompts:) averages several prompt projections the way the upstream zero-shot evaluator does. For large collections use the streaming form. It loads inputs lazily, batches texts by length and images by size, overlaps CPU preprocessing with GPU work and reports per-item failures without stopping:  Media is passed materialized: an RGBImage or an array of decoded frames. MediaLoader decodes files with ImageIO and AVFoundation. Sandboxed apps should call it while they still have access to the file. Checkpoints The default is the official bf16 checkpoint. repo also accepts MLX conversions that keep the official key names, such as nativ-community’s Mistral-Multimodal-Embed-1B-<variant> repositories. Those quantize only the text tower (4, 5, 6 or 8-bit affine, mxfp4, mxfp8, nvfp4), which is where most of the weights live. The vision side stays bf16, so image and video embeddings are unchanged. Quantization is read from config.json (quantization).  Compare embeddings only within one checkpoint variant. A text vector from a 4-bit text tower is close to, but not interchangeable with, one from the bf16 tower. Accuracy In float32 the port matches the upstream PyTorch implementation to cosine 1.0000000. In bf16 it stays within the reference’s own bf16 drift (cosine ≥ 0.9993). Image preprocessing reproduces OpenCV’s INTER_AREA resize to 1e-6. Decoding is the one source of difference: ImageIO and AVFoundation don’t produce exactly PIL’s or OpenCV’s pixels, and the model is sensitive to small input changes. A file decoded here lands at cosine 0.95–0.99 from the Python embedding of the same file, while retrieval rankings agree. Pass your own RGBImage bytes if you need bit-level agreement with embeddings built in Python.",
+    "summary" : "Text, image and video embeddings with Mistral Multimodal Embed (“Clipstral”) on Apple silicon, in one 1024-dimensional space.",
+    "title" : "MLXClipstral"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/video"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Preprocessing for video frames. ",
+    "summary" : "Preprocessing for video frames.",
+    "title" : "video"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/textNormEps"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "textNormEps"
+  },
+  {
+    "headings" : [
+      "Discussion"
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralModel\/load(directory:towers:dtype:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Loads config.json + *.safetensors from a checkpoint directory.  The model snapshot. Towers to build; the others’ weights are skipped. Cast floating-point weights to this dtype, or nil to keep the checkpoint’s bfloat16. .float32 reproduces the reference’s CPU precision (2× memory, slower). Discussion Accepts the official PyTorch-layout checkpoint and MLX conversions with the same key names (already-NHWC patch conv), including quantized ones: when config.json has quantization, every module the checkpoint ships .scales for becomes a quantized layer before loading.",
+    "summary" : "Loads config.json + *.safetensors from a checkpoint directory.",
+    "title" : "load(directory:towers:dtype:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSessionConfiguration\/parallelism"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Concurrent loads + preprocessing (nil = active processor count). ",
+    "summary" : "Concurrent loads + preprocessing (nil = active processor count).",
+    "title" : "parallelism"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/PixelValues\/values"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "height · width · 3 normalized values. ",
+    "summary" : "height · width · 3 normalized values.",
+    "title" : "values"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Hyperparameters of the Clipstral dual encoder, decoded from the checkpoint’s config.json. ",
+    "summary" : "Hyperparameters of the Clipstral dual encoder, decoded from the checkpoint’s config.json.",
+    "title" : "ClipstralConfiguration"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSession\/prepare(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Tokenizes or preprocesses one input (pure CPU; safe to call concurrently). ",
+    "summary" : "Tokenizes or preprocesses one input (pure CPU; safe to call concurrently).",
+    "title" : "prepare(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralConfiguration\/temporalNumAttentionHeads"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : " ",
+    "summary" : "",
+    "title" : "temporalNumAttentionHeads"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/union(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from OptionSet.union(_:). ",
+    "summary" : "Inherited from OptionSet.union(_:).",
+    "title" : "union(_:)"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/init(_:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from SetAlgebra.init(_:). ",
+    "summary" : "Inherited from SetAlgebra.init(_:).",
+    "title" : "init(_:)"
+  },
+  {
+    "headings" : [
+      "Overview"
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralModel"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "The Clipstral dual encoder (Mistral Multimodal Embed).  Overview Inputs are already tokenized \/ preprocessed; see ClipstralSession for the end-to-end API. Every method returns [N, 1024] float32 unit vectors, so a dot product is a cosine similarity.",
+    "summary" : "The Clipstral dual encoder (Mistral Multimodal Embed).",
+    "title" : "ClipstralModel"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralSessionConfiguration\/init()"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "The defaults. ",
+    "summary" : "The defaults.",
+    "title" : "init()"
+  },
+  {
+    "headings" : [
+
+    ],
+    "kind" : "symbol",
+    "location" : {
+      "reference" : {
+        "interfaceLanguage" : "swift",
+        "url" : "doc:\/\/mlx-swift-clipstral.mlxclipstral\/documentation\/MLXClipstral\/ClipstralTowers\/init(rawValue:)"
+      },
+      "type" : "topLevelPage"
+    },
+    "rawIndexableTextContent" : "Inherited from OptionSet.init(rawValue:). ",
+    "summary" : "Inherited from OptionSet.init(rawValue:).",
+    "title" : "init(rawValue:)"
+  }
+]
